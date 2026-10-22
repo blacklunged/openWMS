@@ -1,0 +1,23 @@
+# Секреты
+.env
+.env.*
+!.env.example
+
+# Зависимости и сборка
+node_modules/
+dist/
+build/
+coverage/
+.turbo/
+.expo/
+*.log
+
+# Claude Code: рабочие копии воркеров и локальные настройки
+.claude/worktrees/
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Прочее
+.DS_Store
+.idea/
+.vscode/
