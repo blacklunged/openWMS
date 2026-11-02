@@ -40,6 +40,7 @@
 | `tsd-worker` | `apps/tsd/**` | всё остальное |
 | `test-writer` | тестовые файлы (`*.test.ts`, `*.spec.ts`, каталоги `test/`) в любой зоне | прикладной код, `packages/shared` |
 | `api-researcher` | `docs/api-refs/**` | всё остальное; код не пишет |
+| `researcher` | `docs/research/**` | всё остальное; код не пишет |
 | `reviewer` | ничего (только чтение) | всё |
 | `adr-writer` | `docs/adr/**` | всё остальное |
 

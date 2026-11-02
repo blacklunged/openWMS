@@ -21,3 +21,10 @@ CLAUDE.local.md
 .DS_Store
 .idea/
 .vscode/
+
+# Снимки спецификаций Ozon и WB (условия использования не проверены; в git — только выжимки и метаданные)
+docs/api-refs/_specs/ozon/*
+docs/api-refs/_specs/wb/*
+!docs/api-refs/_specs/ozon/.gitkeep
+!docs/api-refs/_specs/wb/.gitkeep
+scripts/specs/node_modules/

@@ -22,3 +22,22 @@ bash scripts/check-invariants.sh path/to/file.ts
 Это эвристики на регулярных выражениях: возможны ложные срабатывания (например, строка `'NEW'` в несвязанном контексте) и пропуски (динамически собранные строки). Окончательное решение остаётся за `reviewer` (`.claude/agents/reviewer.md`).
 
 > **TODO (после появления кода):** перенести эти проверки в правила ESLint (`no-restricted-syntax` / `no-restricted-imports` / собственные правила) и запускать их в CI; хук оставить как быструю обратную связь для агентов.
+
+## specs/fetch-specs-browser.mjs
+
+Сохраняет OpenAPI/Swagger-файлы, которые страница документации площадки сама загружает в браузере (то же, что вручную через DevTools → Network). Использует Playwright (Chromium, headless).
+
+```bash
+cd scripts/specs
+pnpm install                      # или npm install
+pnpm exec playwright install chromium
+node fetch-specs-browser.mjs ozon "https://docs.ozon.ru/api/seller/"
+node fetch-specs-browser.mjs wb "<url раздела OpenAPI на dev.wildberries.ru>" --headed
+```
+
+Результат — в `docs/api-refs/_specs/<площадка>/`: файл спецификации и `*.meta.json` (URL, дата, SHA-256).
+
+Ограничения и правила:
+- Скрипт **ничего не обходит**: User-Agent не подменяется, прокси и stealth нет. При ответе 403/429/498 он останавливается (код 3) и повторов не делает. В этом случае скачайте файл вручную.
+- Это публичные страницы для личного использования автора; перед публикацией проверьте лицензию и условия использования файлов. Снимки Ozon и WB в git не коммитятся (см. `.gitignore`).
+- Правило определения файла: JSON с ключом `openapi`/`swagger` или YAML, начинающийся с него. Другие ответы игнорируются.

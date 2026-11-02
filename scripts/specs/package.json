@@ -1,0 +1,12 @@
+{
+  "name": "openwms-specs-fetch",
+  "private": true,
+  "type": "module",
+  "description": "Вспомогательный скрипт: сохранить OpenAPI-спецификации площадок, которые страница документации сама загружает в браузере",
+  "scripts": {
+    "fetch": "node fetch-specs-browser.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.49.1"
+  }
+}
