@@ -1,0 +1,2771 @@
+{
+ "x-source": {
+  "file": "docs/api-refs/_specs/ozon/swagger.json",
+  "sha256": "dee16cf001cf648e1eeb30dfd8ddaa263f5142abde8535b45ae816f0568b5647",
+  "info_version": 2.1
+ },
+ "paths": {
+  "/v4/posting/fbs/unfulfilled/list": {
+   "post": {
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListRequest"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "description": "Список необработанных отправлений",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListResponse"
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "Неверный параметр",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/rpcStatus"
+        }
+       }
+      }
+     },
+     "403": {
+      "description": "Доступ запрещён",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/rpcStatus"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "Ответ не найден",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/rpcStatus"
+        }
+       }
+      }
+     },
+     "409": {
+      "description": "Конфликт запроса",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/rpcStatus"
+        }
+       }
+      }
+     },
+     "500": {
+      "description": "Внутренняя ошибка сервера",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/rpcStatus"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v3/posting/fbs/get": {
+   "post": {
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/postingv3GetFbsPostingRequest"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "description": "Информация об отправлении",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/v3GetFbsPostingResponseV3"
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "Неверный параметр",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/rpcStatus"
+        }
+       }
+      }
+     },
+     "403": {
+      "description": "Доступ запрещён",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/rpcStatus"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "Ответ не найден",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/rpcStatus"
+        }
+       }
+      }
+     },
+     "409": {
+      "description": "Конфликт запроса",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/rpcStatus"
+        }
+       }
+      }
+     },
+     "500": {
+      "description": "Внутренняя ошибка сервера",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/rpcStatus"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v4/posting/fbs/ship": {
+   "post": {
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/fbsv4FbsPostingShipV4Request"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "description": "Результат сборки заказа",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/fbsv4FbsPostingShipV4Response"
+        }
+       }
+      }
+     },
+     "default": {
+      "description": "Ошибка",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/rpcStatus"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v3/posting/fbs/package-label/create": {
+   "post": {
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/posting.v3.PostingFbsPackageLabelCreateRequest"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "description": "Задания на формирование этикеток",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/posting.v3.PostingFbsPackageLabelCreateResponse"
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "Неверный параметр",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/rpcStatus"
+        }
+       }
+      }
+     },
+     "403": {
+      "description": "Доступ запрещён",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/rpcStatus"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "Ответ не найден",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/rpcStatus"
+        }
+       }
+      }
+     },
+     "409": {
+      "description": "Конфликт запроса",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/rpcStatus"
+        }
+       }
+      }
+     },
+     "500": {
+      "description": "Внутренняя ошибка сервера",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/rpcStatus"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v2/posting/fbs/package-label/get": {
+   "post": {
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/posting.v2.PostingFbsPackageLabelGetRequest"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "description": "Статус формирования этикеток или файл с ними",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/posting.v2.PostingFbsPackageLabelGetResponse"
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "Неверный параметр",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/rpcStatus"
+        }
+       }
+      }
+     },
+     "403": {
+      "description": "Доступ запрещён",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/rpcStatus"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "Ответ не найден",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/rpcStatus"
+        }
+       }
+      }
+     },
+     "409": {
+      "description": "Конфликт запроса",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/rpcStatus"
+        }
+       }
+      }
+     },
+     "500": {
+      "description": "Внутренняя ошибка сервера",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/rpcStatus"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "components": {
+  "schemas": {
+   "FbsPostingDetailCourier": {
+    "type": "object",
+    "title": "object",
+    "description": "Данные о курьере.",
+    "properties": {
+     "car_model": {
+      "type": "string",
+      "description": "Модель автомобиля."
+     },
+     "car_number": {
+      "type": "string",
+      "description": "Номер автомобиля."
+     },
+     "name": {
+      "type": "string",
+      "description": "Полное имя курьера."
+     },
+     "phone": {
+      "type": "string",
+      "description": "Телефон курьера. \n\nВсегда возвращает пустую строку `\"\"`.\n"
+     }
+    }
+   },
+   "FbsPostingDetailPrrOption": {
+    "type": "object",
+    "title": "object",
+    "description": "Информация об услуге погрузочно-разгрузочных работ. Актуально для КГТ-отправлений с доставкой силами продавца или интегрированной службой.",
+    "properties": {
+     "code": {
+      "type": "string",
+      "description": "Код услуги погрузочно-разгрузочных работ:\n- `lift` — подъём на лифте.\n- `stairs` — подъём по лестнице.\n- `none` — покупатель отказался от услуги, поднимать товары не нужно.\n- `delivery_default` — доставка включена в стоимость, по условиям оферты нужно доставить товар на этаж.\n"
+     },
+     "price": {
+      "type": "string",
+      "description": "Стоимость услуги, которую Ozon компенсирует продавцу."
+     },
+     "currency_code": {
+      "type": "string",
+      "description": "Валюта."
+     },
+     "floor": {
+      "type": "string",
+      "description": "Этаж, на который нужно поднять товар."
+     }
+    }
+   },
+   "FbsPostingShipV4RequestPackage": {
+    "required": [
+     "products"
+    ],
+    "type": "object",
+    "title": "object",
+    "properties": {
+     "products": {
+      "type": "array",
+      "items": {
+       "$ref": "#/components/schemas/FbsPostingShipV4RequestPackageProduct"
+      },
+      "description": "Список товаров в отправлении."
+     }
+    }
+   },
+   "FbsPostingShipV4RequestPackageProduct": {
+    "required": [
+     "product_id",
+     "quantity"
+    ],
+    "type": "object",
+    "title": "object",
+    "properties": {
+     "product_id": {
+      "type": "integer",
+      "format": "int64",
+      "description": "Идентификатор товара в системе Ozon — SKU."
+     },
+     "quantity": {
+      "type": "integer",
+      "format": "int32",
+      "description": "Количество экземпляров."
+     }
+    }
+   },
+   "FbsPostingShipV4RequestWith": {
+    "type": "object",
+    "title": "object",
+    "description": "Дополнительная информация.",
+    "properties": {
+     "additional_data": {
+      "type": "boolean",
+      "description": "Чтобы получить дополнительную информацию, передайте `true`."
+     }
+    }
+   },
+   "FbsPostingShipV4ResponseShipAdditionalData": {
+    "properties": {
+     "posting_number": {
+      "type": "string",
+      "description": "Номер отправления."
+     },
+     "products": {
+      "description": "Список товаров в отправлении.",
+      "items": {
+       "$ref": "#/components/schemas/fbsv4PostingProductDetailWithoutDimensions"
+      }
+     }
+    }
+   },
+   "PostingFinancialDataProduct": {
+    "properties": {
+     "actions": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "description": "Список акций."
+     },
+     "currency_code": {
+      "type": "string",
+      "description": "Валюта ваших цен. Cовпадает с валютой, которая установлена в настройках личного кабинета.\n\nВозможные значения: \n  - `RUB` — российский рубль,\n  - `BYN` — белорусский рубль,\n  - `KZT` — тенге,\n  - `EUR` — евро,\n  - `USD` — доллар США,\n  - `CNY` — юань.\n"
+     },
+     "customer_currency_code": {
+      "type": "string",
+      "description": "Код валюты покупателя."
+     },
+     "commission_amount": {
+      "format": "double",
+      "type": "number",
+      "description": "Размер комиссии за товар."
+     },
+     "commission_percent": {
+      "format": "int64",
+      "type": "integer",
+      "description": "Процент комиссии."
+     },
+     "commissions_currency_code": {
+      "type": "string",
+      "description": "Код валюты, в которой рассчитывались комиссии."
+     },
+     "old_price": {
+      "format": "double",
+      "type": "number",
+      "description": "Цена до учёта скидок. На карточке товара отображается зачёркнутой."
+     },
+     "payout": {
+      "format": "double",
+      "type": "number",
+      "description": "Выплата продавцу."
+     },
+     "price": {
+      "format": "double",
+      "type": "number",
+      "description": "Цена товара с учётом акций, кроме акций за счёт Ozon."
+     },
+     "customer_price": {
+      "format": "double",
+      "type": "number",
+      "description": "Цена товара для покупателя с учётом скидок продавца и Ozon."
+     },
+     "product_id": {
+      "format": "int64",
+      "type": "integer",
+      "description": "Идентификатор товара в системе Ozon — SKU."
+     },
+     "quantity": {
+      "format": "int64",
+      "type": "integer",
+      "description": "Количество товара в отправлении."
+     },
+     "total_discount_percent": {
+      "format": "double",
+      "type": "number",
+      "description": "Процент скидки."
+     },
+     "total_discount_value": {
+      "format": "double",
+      "type": "number",
+      "description": "Сумма скидки."
+     }
+    },
+    "type": "object",
+    "title": "object"
+   },
+   "fbsv4FbsPostingShipV4Request": {
+    "required": [
+     "packages",
+     "posting_number"
+    ],
+    "type": "object",
+    "title": "object",
+    "properties": {
+     "packages": {
+      "items": {
+       "$ref": "#/components/schemas/FbsPostingShipV4RequestPackage"
+      },
+      "description": "Список упаковок. Каждая упаковка содержит список отправлений, на которые делится заказ."
+     },
+     "posting_number": {
+      "type": "string",
+      "description": "Номер отправления."
+     },
+     "with": {
+      "$ref": "#/components/schemas/FbsPostingShipV4RequestWith"
+     }
+    }
+   },
+   "fbsv4FbsPostingShipV4Response": {
+    "type": "object",
+    "title": "object",
+    "properties": {
+     "additional_data": {
+      "description": "Дополнительная информация об отправлениях.",
+      "items": {
+       "$ref": "#/components/schemas/FbsPostingShipV4ResponseShipAdditionalData"
+      }
+     },
+     "result": {
+      "description": "Результат сборки отправлений.",
+      "items": {
+       "type": "string"
+      }
+     }
+    }
+   },
+   "fbsv4PostingProductDetailWithoutDimensions": {
+    "type": "object",
+    "title": "object",
+    "properties": {
+     "mandatory_mark": {
+      "description": "Обязательная маркировка «Честный ЗНАК».",
+      "items": {
+       "type": "string"
+      }
+     },
+     "name": {
+      "description": "Название товара.",
+      "type": "string"
+     },
+     "offer_id": {
+      "type": "string",
+      "description": "Идентификатор товара в системе продавца — артикул."
+     },
+     "price": {
+      "type": "string",
+      "description": "Цена."
+     },
+     "quantity": {
+      "type": "integer",
+      "format": "int32",
+      "description": "Количество товара в отправлении."
+     },
+     "sku": {
+      "type": "integer",
+      "format": "int64",
+      "description": "Идентификатор товара в системе Ozon — SKU."
+     },
+     "currency_code": {
+      "type": "string",
+      "description": "Валюта ваших цен. Cовпадает с валютой, которая установлена в настройках личного кабинета.\n\nВозможные значения: \n  - `RUB` — российский рубль,\n  - `BYN` — белорусский рубль,\n  - `KZT` — тенге,\n  - `EUR` — евро,\n  - `USD` — доллар США,\n  - `CNY` — юань.\n"
+     }
+    }
+   },
+   "money.Money.Current_tariff_charge": {
+    "type": "object",
+    "description": "Скидка или надбавка.",
+    "properties": {
+     "amount": {
+      "type": "string",
+      "description": "Сумма."
+     },
+     "currency": {
+      "type": "string",
+      "description": "Валюта."
+     }
+    }
+   },
+   "money.Money.Current_tariff_min_charge": {
+    "type": "object",
+    "description": "Минимальная скидка или надбавка.",
+    "properties": {
+     "amount": {
+      "type": "string",
+      "description": "Сумма."
+     },
+     "currency": {
+      "type": "string",
+      "description": "Валюта."
+     }
+    }
+   },
+   "money.Money.Next_tariff_charge": {
+    "type": "object",
+    "description": "Скидка или надбавка через время из параметра `next_tariff_starts_at`.",
+    "properties": {
+     "amount": {
+      "type": "string",
+      "description": "Сумма."
+     },
+     "currency": {
+      "type": "string",
+      "description": "Валюта."
+     }
+    }
+   },
+   "money.Money.Next_tariff_min_charge": {
+    "type": "object",
+    "description": "Минимальная скидка или надбавка через время из параметра `next_tariff_starts_at`.",
+    "properties": {
+     "amount": {
+      "type": "string",
+      "description": "Сумма."
+     },
+     "currency": {
+      "type": "string",
+      "description": "Валюта."
+     }
+    }
+   },
+   "money.postingMoney": {
+    "type": "object",
+    "description": "Цена товара.",
+    "properties": {
+     "amount": {
+      "type": "string",
+      "description": "Сумма."
+     },
+     "currency": {
+      "type": "string",
+      "description": "Валюта."
+     }
+    }
+   },
+   "posting.v2.PostingFbsPackageLabelGetRequest": {
+    "type": "object",
+    "required": [
+     "task_id"
+    ],
+    "properties": {
+     "task_id": {
+      "type": "integer",
+      "format": "int64",
+      "description": "Идентификатор задания из ответа метода [/v3/posting/fbs/package-label/create](#operation/PostingFbsPackageLabelCreate)."
+     }
+    }
+   },
+   "posting.v2.PostingFbsPackageLabelGetResponse": {
+    "type": "object",
+    "properties": {
+     "error": {
+      "$ref": "#/components/schemas/posting.v2.PostingFbsPackageLabelGetResponse.Error"
+     },
+     "file_url": {
+      "type": "string",
+      "description": "Ссылка на файл с этикетками."
+     },
+     "status": {
+      "$ref": "#/components/schemas/posting.v2.PostingFbsPackageLabelGetResponse.Status"
+     }
+    }
+   },
+   "posting.v2.PostingFbsPackageLabelGetResponse.Error": {
+    "type": "object",
+    "description": "Ошибка, которая возникла при формировании этикеток.",
+    "properties": {
+     "code": {
+      "type": "string",
+      "description": "Код ошибки."
+     },
+     "message": {
+      "type": "string",
+      "description": "Описание ошибки."
+     }
+    }
+   },
+   "posting.v2.PostingFbsPackageLabelGetResponse.Status": {
+    "type": "object",
+    "description": "Статус задания.",
+    "properties": {
+     "code": {
+      "type": "string",
+      "description": "Статус формирования этикеток:\n- `pending` — задание в очереди;\n- `in_progress` — формируются;\n- `completed` — файл с этикетками готов;\n- `error` — ошибка при создании файла.\n"
+     },
+     "postings_count": {
+      "type": "integer",
+      "format": "int32",
+      "description": "Количество отправлений, по которым запрашивались этикетки."
+     },
+     "printed_postings_count": {
+      "type": "integer",
+      "format": "int32",
+      "description": "Количество отправлений, по которым получилось сгенерировать этикетки."
+     },
+     "unprinted_postings": {
+      "type": "array",
+      "description": "Информация об ошибках, из-за которых не получилось сгенерировать этикетки.",
+      "items": {
+       "$ref": "#/components/schemas/posting.v2.PostingFbsPackageLabelGetResponse.Status.UnprintedPostings"
+      }
+     }
+    }
+   },
+   "posting.v2.PostingFbsPackageLabelGetResponse.Status.UnprintedPostings": {
+    "type": "object",
+    "properties": {
+     "message": {
+      "type": "string",
+      "description": "Описание ошибки."
+     },
+     "posting_number": {
+      "type": "string",
+      "description": "Номер отправления."
+     }
+    }
+   },
+   "posting.v3.FbsPosting.Container.CargoType.Enum": {
+    "type": "string",
+    "default": "BOX",
+    "enum": [
+     "BOX",
+     "PALLET"
+    ],
+    "description": "Тип грузоместа: \n  - `BOX` — коробка;\n  - `PALLET` — палета.\n"
+   },
+   "posting.v3.FbsPostingDetail.ExternalOrder": {
+    "type": "object",
+    "description": "Информация о заказе с внешней платформы.",
+    "properties": {
+     "is_external": {
+      "type": "boolean",
+      "description": "`true`, если заказ с внешней платформы.\n"
+     },
+     "platform_name": {
+      "type": "string",
+      "description": "Название платформы, с которой сделали заказ."
+     }
+    }
+   },
+   "posting.v3.FbsPostingDetail.SortingCenter": {
+    "type": "object",
+    "title": "object",
+    "description": "Информация о сортировочном центре, в который нужно привезти отправление. Для `integration_type_flow = hybrid_3pl_tracking`.\nЕсли значение `null`, информацию получить не удалось.\n",
+    "properties": {
+     "code": {
+      "type": "string",
+      "description": "Код сортировочного центра."
+     },
+     "name": {
+      "type": "string",
+      "description": "Название сортировочного центра."
+     }
+    }
+   },
+   "posting.v3.PostingFbsPackageLabelCreateRequest": {
+    "type": "object",
+    "required": [
+     "posting_numbers"
+    ],
+    "properties": {
+     "posting_numbers": {
+      "type": "array",
+      "description": "Номера отправлений, для которых нужны этикетки.",
+      "minItems": 1,
+      "maxItems": 1000,
+      "items": {
+       "type": "string"
+      }
+     }
+    }
+   },
+   "posting.v3.PostingFbsPackageLabelCreateResponse": {
+    "type": "object",
+    "properties": {
+     "tasks": {
+      "type": "array",
+      "description": "Список заданий.",
+      "items": {
+       "$ref": "#/components/schemas/posting.v3.PostingFbsPackageLabelCreateResponse.Tasks"
+      }
+     }
+    }
+   },
+   "posting.v3.PostingFbsPackageLabelCreateResponse.Tasks": {
+    "type": "object",
+    "properties": {
+     "task_id": {
+      "type": "integer",
+      "format": "int64",
+      "description": "Идентификатор задания. Получите файл с этикетками методом [/v2/posting/fbs/package-label/get](#operation/PostingFbsPackageLabelGet)."
+     },
+     "task_type": {
+      "type": "string",
+      "description": "Тип задания:\n- `big_label` — для обычной этикетки;\n- `small_label` — для маленькой этикетки.\n"
+     }
+    }
+   },
+   "posting.v4.PostingFbsListResponse.Postings.Container": {
+    "type": "object",
+    "description": "Информация о грузоместе.",
+    "properties": {
+     "cargo_type": {
+      "description": "Тип грузоместа.",
+      "$ref": "#/components/schemas/posting.v3.FbsPosting.Container.CargoType.Enum"
+     },
+     "container_date": {
+      "type": "string",
+      "description": "Дата создания грузоместа в часовом поясе склада."
+     },
+     "container_id": {
+      "type": "integer",
+      "format": "int64",
+      "description": "Идентификатор грузоместа."
+     },
+     "container_number": {
+      "type": "integer",
+      "format": "int32",
+      "description": "Порядковый номер грузоместа."
+     }
+    }
+   },
+   "posting.v4.PostingFbsListResponse.Postings.TarifficationStep": {
+    "type": "object",
+    "properties": {
+     "min_charge": {
+      "$ref": "#/components/schemas/money.Money.Current_tariff_min_charge"
+     },
+     "tariff_charge": {
+      "$ref": "#/components/schemas/money.Money.Current_tariff_charge"
+     },
+     "tariff_deadline_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Дата и время окончания этапа тарификации. После этой даты автоматически начинается следующий этап."
+     },
+     "tariff_rate": {
+      "type": "number",
+      "format": "double",
+      "description": "Процент скидки или надбавки."
+     },
+     "tariff_type": {
+      "description": "Тип тарификации.",
+      "type": "string"
+     }
+    }
+   },
+   "posting.v4.PostingFbsUnfulfilledListRequest": {
+    "type": "object",
+    "properties": {
+     "cursor": {
+      "type": "string",
+      "description": "Указатель для выборки следующих данных."
+     },
+     "filter": {
+      "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListRequest.Filter"
+     },
+     "limit": {
+      "type": "integer",
+      "format": "int64",
+      "minimum": 1,
+      "maximum": 100,
+      "description": "Количество значений в ответе."
+     },
+     "sort_dir": {
+      "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListRequest.SortDir.Enum"
+     },
+     "translit": {
+      "description": "`true`, чтобы включить транслитерацию адреса из кириллицы в латиницу.\n",
+      "type": "boolean"
+     },
+     "with": {
+      "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListRequest.With"
+     }
+    }
+   },
+   "posting.v4.PostingFbsUnfulfilledListRequest.Filter": {
+    "type": "object",
+    "description": "Фильтр запроса.\n\nИспользуйте фильтр по времени сборки — `cutoff` или по дате передачи отправления в доставку — `delivering_date`.\nЕсли использовать их вместе, в ответе вернётся ошибка.\n\nЧтобы использовать фильтр по времени сборки, заполните поля `cutoff_from` и `cutoff_to`.\n\nЧтобы использовать фильтр по дате передачи отправления в доставку, заполните поля `delivering_date_from` и `delivering_date_to`.\n",
+    "properties": {
+     "cutoff_from": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": " YYYY-MM-DDThh:mm:ss.mcsZ",
+      "description": "Время, до которого продавцу нужно собрать заказ. Начало периода."
+     },
+     "cutoff_to": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": " YYYY-MM-DDThh:mm:ss.mcsZ",
+      "description": "Время, до которого продавцу нужно собрать заказ. Конец периода."
+     },
+     "delivering_date_from": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Минимальная дата передачи отправления в доставку."
+     },
+     "delivering_date_to": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Максимальная дата передачи отправления в доставку."
+     },
+     "delivery_method_ids": {
+      "description": "Идентификатор способа доставки. Можно получить с помощью метода [/v1/delivery-method/list](#operation/WarehouseAPI_DeliveryMethodList).",
+      "type": "array",
+      "maxItems": 1000,
+      "items": {
+       "type": "string",
+       "format": "int64"
+      }
+     },
+     "last_changed_status_date": {
+      "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListRequest.Filter.LastChangedStatusDate"
+     },
+     "provider_ids": {
+      "description": "Идентификатор службы доставки. Можно получить с помощью метода [/v1/delivery-method/list](#operation/WarehouseAPI_DeliveryMethodList).",
+      "type": "array",
+      "maxItems": 1000,
+      "items": {
+       "type": "string",
+       "format": "int64"
+      }
+     },
+     "statuses": {
+      "type": "array",
+      "description": "Статус отправления:\n- `acceptance_in_progress` — идёт приёмка;\n- `awaiting_approve` — ожидает подтверждения;\n- `awaiting_packaging` — ожидает упаковки;\n- `awaiting_registration` — ожидает регистрации;\n- `awaiting_deliver` — ожидает отгрузки;\n- `arbitration` — арбитраж;\n- `client_arbitration` — клиентский арбитраж доставки;\n- `delivering` — доставляется;\n- `driver_pickup` — у водителя;\n- `not_accepted` — не принято на сортировочном центре.\n",
+      "items": {
+       "type": "string"
+      }
+     },
+     "warehouse_ids": {
+      "type": "array",
+      "maxItems": 1000,
+      "description": "Идентификатор склада. Можно получить с помощью метода [/v1/warehouse/list](#operation/WarehouseAPI_WarehouseList).",
+      "items": {
+       "type": "string",
+       "format": "int64"
+      }
+     }
+    }
+   },
+   "posting.v4.PostingFbsUnfulfilledListRequest.Filter.LastChangedStatusDate": {
+    "type": "object",
+    "description": "Период, в который последний раз изменялся статус отправления.",
+    "properties": {
+     "from": {
+      "description": "Дата начала периода.",
+      "type": "string",
+      "format": "date-time"
+     },
+     "to": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Дата окончания периода."
+     }
+    }
+   },
+   "posting.v4.PostingFbsUnfulfilledListRequest.SortDir.Enum": {
+    "type": "string",
+    "description": "Направление сортировки:\n- `ASC` — по возрастанию;\n- `DESC` — по убыванию.\n",
+    "enum": [
+     "ASC",
+     "DESC"
+    ]
+   },
+   "posting.v4.PostingFbsUnfulfilledListRequest.With": {
+    "type": "object",
+    "description": "Дополнительные поля, которые нужно добавить в ответ.",
+    "properties": {
+     "analytics_data": {
+      "description": "`true`, чтобы добавить в ответ данные аналитики.\n",
+      "type": "boolean"
+     },
+     "barcodes": {
+      "description": "`true`, чтобы добавить в ответ штрихкоды отправления.\n",
+      "type": "boolean"
+     },
+     "financial_data": {
+      "description": "`true`, чтобы добавить в ответ финансовые данные.\n",
+      "type": "boolean"
+     },
+     "legal_info": {
+      "description": "`true`, чтобы добавить в ответ юридическую информацию.\n",
+      "type": "boolean"
+     }
+    }
+   },
+   "posting.v4.PostingFbsUnfulfilledListResponse": {
+    "type": "object",
+    "properties": {
+     "count": {
+      "type": "integer",
+      "format": "int64",
+      "description": "Количество отправлений в ответе."
+     },
+     "cursor": {
+      "type": "string",
+      "description": "Указатель для выборки следующих данных."
+     },
+     "has_next": {
+      "type": "boolean",
+      "description": "`true`, если в ответе вернулись не все отправления.\n"
+     },
+     "postings": {
+      "type": "array",
+      "description": "Список отправлений.",
+      "items": {
+       "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListResponse.Postings"
+      }
+     }
+    }
+   },
+   "posting.v4.PostingFbsUnfulfilledListResponse.Postings": {
+    "type": "object",
+    "properties": {
+     "addressee": {
+      "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListResponse.Postings.Addressee"
+     },
+     "analytics_data": {
+      "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListResponse.Postings.AnalyticsData"
+     },
+     "available_actions": {
+      "type": "array",
+      "description": "Доступные действия и информация об отправлении:\n- `arbitration` — открыть спор;\n- `awaiting_delivery` — перевести в статус «Ожидает отгрузки»;\n- `can_create_chat` — начать чат с покупателем;\n- `cancel` — отменить отправление;\n- `click_track_number` — просмотреть по трек-номеру историю изменения статусов в личном кабинете;\n- `customer_phone_available` — телефон покупателя;\n- `has_weight_products` — весовые товары в отправлении;\n- `hide_region_and_city` — скрыть регион и город покупателя в отчёте;\n- `invoice_get` —  получить информацию из счёта-фактуры;\n- `invoice_send` — создать счёт-фактуру;\n- `invoice_update` — отредактировать счёт-фактуру;\n- `label_download_big` — скачать большую этикетку;\n- `label_download_small` — скачать маленькую этикетку;\n- `label_download` — скачать этикетку;\n- `non_int_delivered` — перевести в статус «Условно доставлен»;\n- `non_int_delivering` — перевести в статус «Доставляется»;\n- `non_int_last_mile` — перевести в статус «Курьер в пути»;\n- `product_cancel` — отменить часть товаров в отправлении;\n- `set_cutoff` — укажите дату отгрузки методом [/v1/posting/cutoff/set](#operation/PostingAPI_SetPostingCutoff) не позже даты в параметре `shipment_date`;\n- `set_timeslot` — изменить время доставки покупателю;\n- `set_track_number` — указать или изменить трек-номер;\n- `ship_async_in_process` — отправление собирается;\n- `ship_async_retry` — собрать отправление повторно после ошибки сборки;\n- `ship_async` — собрать отправление;\n- `ship_with_additional_info` — заполните дополнительную информацию методом [/v6/fbs/posting/product/exemplar/set](https://docs.ozon.ru/api/seller/#operation/PostingAPI_FbsPostingProductExemplarSetV6);\n- `ship` — собрать отправление;\n- `update_cis` — изменить дополнительную информацию.\n",
+      "items": {
+       "type": "string"
+      }
+     },
+     "barcodes": {
+      "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListResponse.Postings.Barcodes"
+     },
+     "cancellation": {
+      "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListResponse.Postings.Cancellation"
+     },
+     "customer": {
+      "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListResponse.Postings.Customer"
+     },
+     "container": {
+      "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListResponse.Postings.Container"
+     },
+     "container_sort_type": {
+      "type": "string",
+      "description": "Тип сортировки грузоместа:\n  - `SORT` — сортируемый;\n  - `NON-SORT` — несортируемый.\n"
+     },
+     "delivering_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Дата передачи отправления в доставку."
+     },
+     "delivery_method": {
+      "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListResponse.Postings.DeliveryMethod"
+     },
+     "delivery_schema": {
+      "type": "string",
+      "description": "Схема доставки:\n- `SDS` — идентификатор единого SKU;\n- `FBO` — идентификатор товара, который продаётся со склада Ozon;\n- `FBS` — идентификатор товара, который продаётся со склада FBS;\n- `Crossborder` — идентификатор товара, который продаётся из-за границы.\n"
+     },
+     "destination_place_id": {
+      "type": "integer",
+      "format": "int64",
+      "description": "Идентификатор места назначения."
+     },
+     "destination_place_name": {
+      "type": "string",
+      "description": "Название места назначения."
+     },
+     "external_order": {
+      "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListResponse.Postings.ExternalOrder"
+     },
+     "financial_data": {
+      "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListResponse.Postings.FinancialData"
+     },
+     "in_process_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Дата и время начала обработки отправления."
+     },
+     "integration_type_flow": {
+      "type": "string",
+      "description": "Процесс обработки отправления:\n- `ozon` — доставка силами Ozon;\n- `aggregator` — доставка внешней службой, Ozon регистрирует заказ;\n- `non_integrated` — доставка силами продавца;\n- `3pl_tracking` — доставка внешней службой, продавец регистрирует заказ;\n- `hybrid` — гибридная интеграция;\n- `hybrid_aggregator` — гибридная интеграция с доставкой внешней службой, Ozon регистрирует заказ;\n- `hybrid_non_integrated` — гибридная интеграция с доставкой силами продавца;\n- `hybrid_3pl_tracking` — гибридная интеграция с доставкой внешней службой, продавец регистрирует заказ;\n- `click_and_collect` — бронирование в магазине партнёра.\n"
+     },
+     "is_click_and_collect": {
+      "type": "boolean",
+      "description": "`true`, если отправление доставляется методом «Самовывоз из магазина».\n"
+     },
+     "is_express": {
+      "type": "boolean",
+      "description": "`true`, если использовалась быстрая доставка Ozon Express.\n"
+     },
+     "is_multibox": {
+      "type": "boolean",
+      "description": "Признак, что в отправлении есть многокоробочный товар и нужно передать количество коробок для него:\n\n- `true` — до сборки передайте количество коробок через метод [/v3/posting/multiboxqty/set](#operation/PostingAPI_PostingMultiBoxQtySetV3).\n- `false` — отправление собрано с указанием количества коробок в параметре `multi_box_qty` или в отправлении нет многокоробочного товара.\n"
+     },
+     "is_presortable": {
+      "type": "boolean",
+      "description": "`true`, если товар пересорт.\n"
+     },
+     "legal_info": {
+      "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListResponse.Postings.LegalInfo"
+     },
+     "multi_box_qty": {
+      "description": "Количество коробок, в которые упакован товар.",
+      "type": "integer",
+      "format": "int32"
+     },
+     "optional": {
+      "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListResponse.Postings.Optional"
+     },
+     "order_id": {
+      "type": "integer",
+      "format": "int64",
+      "description": "Идентификатор заказа, к которому относится отправление."
+     },
+     "order_number": {
+      "type": "string",
+      "description": "Номер заказа, к которому относится отправление."
+     },
+     "parent_posting_number": {
+      "type": "string",
+      "description": "Номер родительского отправления, в результате разделения которого появилось текущее."
+     },
+     "pickup_code_verified_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Дата и время успешной валидации кода курьера. Проверьте код курьера методом [/v1/posting/fbs/pick-up-code/verify](#operation/PostingAPI_PostingFBSPickupCodeVerify)."
+     },
+     "posting_number": {
+      "type": "string",
+      "description": "Номер отправления."
+     },
+     "products": {
+      "type": "array",
+      "description": "Список товаров в отправлении.",
+      "items": {
+       "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListResponse.Postings.Products"
+      }
+     },
+     "prr_option": {
+      "type": "string",
+      "description": "Код услуги погрузочно-разгрузочных работ:\n- `lift` — подъём на лифте;\n- `stairs` — подъём по лестнице;\n- `none` — покупатель отказался от услуги, поднимать товары не нужно;\n- `delivery_default` — доставка включена в стоимость, по условиям оферты нужно доставить товар на этаж.\n\nДля КГТ-отправлений с доставкой силами продавца или интегрированной службой.\n"
+     },
+     "quantum_id": {
+      "type": "integer",
+      "format": "int64",
+      "description": "Идентификатор эконом-товара."
+     },
+     "require_blr_traceable_attrs": {
+      "type": "boolean",
+      "description": "`true`, если нужно заполнить атрибуты отслеживаемости.\n"
+     },
+     "requirements": {
+      "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListResponse.Postings.Requirements"
+     },
+     "scanit": {
+      "type": "string",
+      "description": "Штрихкод ScanIt товара."
+     },
+     "shipment_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Дата и время, до которой нужно собрать отправление. Показываем рекомендованное время отгрузки. По истечении этого времени начнёт применяться новый тариф, информацию о нём получите в поле `tariffication`."
+     },
+     "shipment_date_without_delay": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Дата и время отгрузки без просрочки."
+     },
+     "sorting_center": {
+      "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListResponse.Postings.SortingCenter"
+     },
+     "status": {
+      "type": "string",
+      "description": "Статус отправления:\n- `acceptance_in_progress` — идёт приёмка;\n- `arbitration` — арбитраж;\n- `awaiting_approve` — ожидает подтверждения;\n- `awaiting_deliver` — ожидает отгрузки;\n- `awaiting_packaging` — ожидает упаковки;\n- `awaiting_registration` — ожидает регистрации;\n- `awaiting_verification` — создано;\n- `cancelled` — отменено;\n- `cancelled_from_split_pending` — отменено из-за разделения отправления;\n- `client_arbitration` — клиентский арбитраж доставки;\n- `delivering` — доставляется;\n- `driver_pickup` — у водителя;\n- `not_accepted` — не принято на сортировочном центре.\n"
+     },
+     "substatus": {
+      "type": "string",
+      "description": "Подстатус отправления:\n- `posting_acceptance_in_progress`— идёт приёмка;\n- `posting_in_arbitration` — арбитраж;\n- `posting_created` — создано;\n- `posting_in_carriage` — в перевозке;\n- `posting_not_in_carriage` — не добавлено в перевозку;\n- `posting_registered` — зарегистрировано;\n- `posting_transferring_to_delivery`, если `status=awaiting_deliver` — передаётся в доставку;\n- `posting_awaiting_passport_data` — ожидает паспортных данных;\n- `posting_created` — создано;\n- `posting_awaiting_registration` — ожидает регистрации;\n- `posting_registration_error` — ошибка регистрации;\n- `posting_transferring_to_delivery`, если `status=awaiting_registration` — передаётся курьеру;\n- `posting_split_pending` — создано;\n- `posting_canceled` — отменено;\n- `posting_in_client_arbitration` — клиентский арбитраж доставки;\n- `posting_delivered` — доставлено;\n- `posting_received` — получено;\n- `posting_conditionally_delivered` — условно доставлено;\n- `posting_in_courier_service` — курьер в пути;\n- `posting_in_pickup_point` — в пункте выдачи;\n- `posting_on_way_to_city` — в пути в ваш город;\n- `posting_on_way_to_pickup_point` — в пути в пункт выдачи;\n- `posting_returned_to_warehouse` — возвращено на склад;\n- `posting_transferred_to_courier_service` — передаётся в службу доставки;\n- `posting_driver_pick_up` — у водителя;\n- `posting_not_in_sort_center` — не принято на сортировочном центре;\n- `ship_failed` — сборка не удалась.\n"
+     },
+     "tariffication": {
+      "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListResponse.Postings.Tariffication"
+     },
+     "tariffication_steps": {
+      "type": "array",
+      "description": "Этапы тарификации.",
+      "items": {
+       "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListResponse.Postings.TarifficationStep"
+      }
+     },
+     "tpl_integration_type": {
+      "type": "string",
+      "description": "Тип интеграции со службой доставки:\n  - `ozon` — доставка службой Ozon;\n  - `3pl_tracking` — доставка интегрированной службой;\n  - `non_integrated` — доставка сторонней службой;\n  - `aggregator` — доставка через партнёрскую доставку Ozon;\n  - `hybryd` — схема доставки Почты России.\n"
+     },
+     "tracking_number": {
+      "type": "string",
+      "description": "Трек-номер отправления."
+     },
+     "volume_weight": {
+      "type": "number",
+      "format": "double",
+      "description": "Объёмный вес товара."
+     }
+    }
+   },
+   "posting.v4.PostingFbsUnfulfilledListResponse.Postings.Addressee": {
+    "type": "object",
+    "description": "Контактные данные получателя.",
+    "properties": {
+     "name": {
+      "type": "string",
+      "description": "Имя получателя."
+     }
+    }
+   },
+   "posting.v4.PostingFbsUnfulfilledListResponse.Postings.AnalyticsData": {
+    "type": "object",
+    "description": "Данные аналитики.",
+    "properties": {
+     "city": {
+      "type": "string",
+      "description": "Город доставки. Только для отправлений rFBS и продавцов из СНГ."
+     },
+     "client_delivery_date_begin": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Дата и время начала доставки. Только для отправлений, оформленных через [Ozon Доставку](#tag/OzonLogistics)."
+     },
+     "client_delivery_date_end": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Ожидаемая дата, до которой заказ будет доставлен. Только для отправлений, оформленных через [Ozon Доставку](#tag/OzonLogistics)."
+     },
+     "delivery_date_begin": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Дата и время начала доставки."
+     },
+     "delivery_date_end": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Дата и время конца доставки."
+     },
+     "delivery_type": {
+      "type": "string",
+      "description": "Способ доставки."
+     },
+     "is_legal": {
+      "type": "boolean",
+      "description": "`true`, если получатель юридическое лицо.\n"
+     },
+     "is_premium": {
+      "type": "boolean",
+      "description": "`true`, если у получателя есть подписка Premium.\n"
+     },
+     "payment_type_group_name": {
+      "type": "string",
+      "description": "Способ оплаты: \n- `картой онлайн`;\n- `карта Ozon Банка`;\n- `автосписание с карты Ozon Банка при выдаче`;\n- `сохранённой картой при получении`;\n- `Система Быстрых Платежей`;\n- `Ozon Рассрочка`;\n- `оплата на расчётный счёт`;\n- `SberPay`;\n- `предоплата на стороне внешнего продавца`.\n"
+     },
+     "region": {
+      "type": "string",
+      "description": "Регион доставки. Только для отправлений rFBS."
+     },
+     "tpl_provider": {
+      "type": "string",
+      "description": "Служба доставки."
+     },
+     "tpl_provider_id": {
+      "type": "integer",
+      "format": "int64",
+      "description": "Идентификатор службы доставки."
+     },
+     "warehouse": {
+      "type": "string",
+      "description": "Название склада отправки заказа."
+     },
+     "warehouse_id": {
+      "type": "integer",
+      "format": "int64",
+      "description": "Идентификатор склада."
+     }
+    }
+   },
+   "posting.v4.PostingFbsUnfulfilledListResponse.Postings.Barcodes": {
+    "type": "object",
+    "description": "Штрихкоды отправления.",
+    "properties": {
+     "lower_barcode": {
+      "type": "string",
+      "description": "Нижний штрихкод на маркировке отправления."
+     },
+     "upper_barcode": {
+      "type": "string",
+      "description": "Верхний штрихкод на маркировке отправления."
+     }
+    }
+   },
+   "posting.v4.PostingFbsUnfulfilledListResponse.Postings.Cancellation": {
+    "type": "object",
+    "description": "Информация об отмене.",
+    "properties": {
+     "affect_cancellation_rating": {
+      "type": "boolean",
+      "description": "`true`, если отмена влияет на рейтинг продавца.\n"
+     },
+     "cancel_reason": {
+      "type": "string",
+      "description": "Причина отмены."
+     },
+     "cancel_reason_id": {
+      "type": "integer",
+      "format": "int64",
+      "description": "Идентификатор причины отмены отправления."
+     },
+     "cancellation_initiator": {
+      "type": "string",
+      "description": "Инициатор отмены:\n- `Продавец`,\n- `Клиент`,\n- `Покупатель`,\n- `Ozon`,\n- `Система`,\n- `Служба доставки`.\n"
+     },
+     "cancellation_type": {
+      "type": "string",
+      "description": "Тип отмены:\n- `seller` — отменено продавцом;\n- `client` или `customer` — отменено покупателем;\n- `ozon` — отменено Ozon;\n- `system` — отменено системой;\n- `delivery` — отменено службой доставки.\n"
+     },
+     "cancelled_after_ship": {
+      "type": "boolean",
+      "description": "`true`, если отмена произошла после сборки отправления.\n"
+     }
+    }
+   },
+   "posting.v4.PostingFbsUnfulfilledListResponse.Postings.Container": {
+    "type": "object",
+    "description": "Информация о грузоместе.",
+    "properties": {
+     "cargo_type": {
+      "description": "Тип грузоместа.",
+      "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListResponse.Postings.Container.CargoType.Enum"
+     },
+     "container_date": {
+      "type": "string",
+      "description": "Дата создания грузоместа в часовом поясе склада."
+     },
+     "container_id": {
+      "type": "integer",
+      "format": "int64",
+      "description": "Идентификатор грузоместа."
+     },
+     "container_number": {
+      "type": "integer",
+      "format": "int32",
+      "description": "Порядковый номер грузоместа."
+     }
+    }
+   },
+   "posting.v4.PostingFbsUnfulfilledListResponse.Postings.Container.CargoType.Enum": {
+    "type": "string",
+    "default": "BOX",
+    "enum": [
+     "BOX",
+     "PALLET"
+    ],
+    "description": "Тип грузоместа: \n  - `BOX` — коробка;\n  - `PALLET` — палета.\n"
+   },
+   "posting.v4.PostingFbsUnfulfilledListResponse.Postings.Customer": {
+    "type": "object",
+    "description": "Информация о покупателе.",
+    "properties": {
+     "address": {
+      "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListResponse.Postings.Customer.Address"
+     },
+     "customer_email": {
+      "type": "string",
+      "description": "Электронная почта покупателя."
+     },
+     "customer_id": {
+      "type": "integer",
+      "format": "int64",
+      "description": "Идентификатор покупателя."
+     },
+     "name": {
+      "type": "string",
+      "description": "Имя покупателя."
+     },
+     "phone": {
+      "type": "string",
+      "description": "Подменный контактный телефон покупателя."
+     }
+    }
+   },
+   "posting.v4.PostingFbsUnfulfilledListResponse.Postings.Customer.Address": {
+    "type": "object",
+    "description": "Информация об адресе доставки.",
+    "properties": {
+     "address_tail": {
+      "type": "string",
+      "description": "Адрес в текстовом формате."
+     },
+     "city": {
+      "type": "string",
+      "description": "Город доставки."
+     },
+     "comment": {
+      "type": "string",
+      "description": "Комментарий к заказу."
+     },
+     "country": {
+      "type": "string",
+      "description": "Страна доставки."
+     },
+     "district": {
+      "type": "string",
+      "description": "Район доставки."
+     },
+     "latitude": {
+      "type": "number",
+      "format": "double",
+      "description": "Широта."
+     },
+     "longitude": {
+      "type": "number",
+      "format": "double",
+      "description": "Долгота."
+     },
+     "provider_pvz_code": {
+      "type": "string",
+      "description": "Код пункта выдачи заказов 3PL-провайдера."
+     },
+     "pvz_code": {
+      "type": "integer",
+      "format": "int64",
+      "description": "Код пункта выдачи заказов."
+     },
+     "region": {
+      "type": "string",
+      "description": "Регион доставки."
+     },
+     "zip_code": {
+      "type": "string",
+      "description": "Почтовый индекс получателя."
+     }
+    }
+   },
+   "posting.v4.PostingFbsUnfulfilledListResponse.Postings.DeliveryMethod": {
+    "type": "object",
+    "description": "Информация о способе доставки.",
+    "properties": {
+     "id": {
+      "type": "integer",
+      "format": "int64",
+      "description": "Идентификатор способа доставки."
+     },
+     "name": {
+      "type": "string",
+      "description": "Название способа доставки."
+     },
+     "tpl_provider": {
+      "type": "string",
+      "description": "Служба доставки."
+     },
+     "tpl_provider_id": {
+      "type": "integer",
+      "format": "int64",
+      "description": "Идентификатор службы доставки."
+     },
+     "warehouse": {
+      "type": "string",
+      "description": "Название склада."
+     },
+     "warehouse_id": {
+      "type": "integer",
+      "format": "int64",
+      "description": "Идентификатор склада."
+     }
+    }
+   },
+   "posting.v4.PostingFbsUnfulfilledListResponse.Postings.ExternalOrder": {
+    "type": "object",
+    "description": "Информация о заказе с внешней платформы.",
+    "properties": {
+     "is_external": {
+      "type": "boolean",
+      "description": "`true`, если заказ с внешней платформы.\n"
+     },
+     "platform_name": {
+      "type": "string",
+      "description": "Название платформы, с которой сделали заказ."
+     }
+    }
+   },
+   "posting.v4.PostingFbsUnfulfilledListResponse.Postings.FinancialData": {
+    "type": "object",
+    "description": "Информация о стоимости товара, размере скидки, выплате и комиссии.",
+    "properties": {
+     "cluster_from": {
+      "type": "string",
+      "description": "Код региона, откуда отправляется заказ."
+     },
+     "cluster_to": {
+      "type": "string",
+      "description": "Код региона, куда доставляется заказ."
+     },
+     "products": {
+      "type": "array",
+      "description": "Список товаров в заказе.",
+      "items": {
+       "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListResponse.Postings.FinancialData.Products"
+      }
+     }
+    }
+   },
+   "posting.v4.PostingFbsUnfulfilledListResponse.Postings.FinancialData.Products": {
+    "type": "object",
+    "properties": {
+     "actions": {
+      "type": "array",
+      "description": "Список акций.",
+      "items": {
+       "type": "string"
+      }
+     },
+     "commission": {
+      "$ref": "#/components/schemas/posting.v4.PostingFbsUnfulfilledListResponse.Postings.FinancialData.Products.Commission"
+     },
+     "customer_price": {
+      "$ref": "#/components/schemas/money.postingMoney"
+     },
+     "old_price": {
+      "type": "number",
+      "format": "double",
+      "description": "Цена до учёта скидок. На карточке товара отображается зачёркнутой."
+     },
+     "payout": {
+      "type": "number",
+      "format": "double",
+      "description": "Выплата продавцу."
+     },
+     "price": {
+      "description": "Цена товара с учётом акций, кроме акций за счёт Ozon.",
+      "type": "number",
+      "format": "double"
+     },
+     "product_id": {
+      "type": "integer",
+      "format": "int64",
+      "description": "Идентификатор товара в системе Ozon — SKU."
+     },
+     "quantity": {
+      "type": "integer",
+      "format": "int64",
+      "description": "Количество товара в отправлении."
+     },
+     "total_discount_percent": {
+      "type": "number",
+      "format": "double",
+      "description": "Процент скидки."
+     },
+     "total_discount_value": {
+      "type": "number",
+      "format": "double",
+      "description": "Сумма скидки."
+     }
+    }
+   },
+   "posting.v4.PostingFbsUnfulfilledListResponse.Postings.FinancialData.Products.Commission": {
+    "type": "object",
+    "description": "Комиссия за товар.",
+    "properties": {
+     "amount": {
+      "type": "number",
+      "format": "double",
+      "description": "Размер комиссии за товар."
+     },
+     "currency": {
+      "type": "string",
+      "description": "Код валюты, в которой рассчитывалась комиссия."
+     },
+     "percent": {
+      "type": "integer",
+      "format": "int64",
+      "description": "Процент комиссии."
+     }
+    }
+   },
+   "posting.v4.PostingFbsUnfulfilledListResponse.Postings.LegalInfo": {
+    "type": "object",
+    "description": "Юридическая информация о покупателе.",
+    "properties": {
+     "company_name": {
+      "type": "string",
+      "description": "Название компании."
+     },
+     "inn": {
+      "type": "string",
+      "description": "ИНН."
+     },
+     "kpp": {
+      "type": "string",
+      "description": "КПП."
+     }
+    }
+   },
+   "posting.v4.PostingFbsUnfulfilledListResponse.Postings.Optional": {
+    "type": "object",
+    "description": "Список товаров с дополнительными характеристиками.",
+    "properties": {
+     "products_with_possible_mandatory_mark": {
+      "type": "array",
+      "description": "Список товаров с возможной маркировкой.",
+      "items": {
+       "type": "string",
+       "format": "int64"
+      }
+     }
+    }
+   },
+   "posting.v4.PostingFbsUnfulfilledListResponse.Postings.Products": {
+    "type": "object",
+    "properties": {
+     "imei": {
+      "type": "array",
+      "description": "Список IMEI мобильных устройств.",
+      "items": {
+       "type": "string"
+      }
+     },
+     "is_blr_traceable": {
+      "type": "boolean",
+      "description": "`true`, если товар отслеживаемый.\n"
+     },
+     "is_marketplace_buyout": {
+      "type": "boolean",
+      "description": "`true`, если Ozon выкупил товар.\n\n[Подробнее о выкупе товаров в Базе знаний продавца](https://seller-edu.ozon.ru/commissions-tariffs/commissions-tariffs-ozon/prodaji-tovarov-v-eaes-i-drugie-strany#какие-товары-выкупает-ozon)\n"
+     },
+     "name": {
+      "type": "string",
+      "description": "Название товара."
+     },
+     "offer_id": {
+      "type": "string",
+      "description": "Идентификатор товара в системе продавца — артикул."
+     },
+     "price": {
+      "$ref": "#/components/schemas/money.postingMoney"
+     },
+     "product_color": {
+      "type": "string",
+      "description": "Цвет товара."
+     },
+     "quantity": {
+      "type": "integer",
+      "format": "int32",
+      "description": "Количество товара в отправлении."
+     },
+     "sku": {
+      "type": "integer",
+      "format": "int64",
+      "description": "Идентификатор товара в системе Ozon — SKU."
+     },
+     "weight": {
+      "type": "number",
+      "format": "double",
+      "description": "Вес товара в упаковке."
+     }
+    }
+   },
+   "posting.v4.PostingFbsUnfulfilledListResponse.Postings.Requirements": {
+    "type": "object",
+    "description": "Товары, для которых нужна дополнительная информация.\n\nЧтобы перевести отправление в следующий статус, передайте:\n- страну-изготовителя; \n- номер грузовой таможенной декларации (ГТД);\n- регистрационный номер партии товара (РНПТ);\n- маркировку «Честный знак»;\n- другие маркировки;\n- вес.\n",
+    "properties": {
+     "products_requiring_change_country": {
+      "type": "array",
+      "description": "Список идентификаторов товаров (SKU), для которых нужно изменить страну-изготовителя. Чтобы изменить страну-изготовителя, используйте методы [/v2/posting/fbs/product/country/list](#operation/PostingAPI_ListCountryProductFbsPostingV2) и [/v2/posting/fbs/product/country/set](#operation/PostingAPI_SetCountryProductFbsPostingV2).",
+      "items": {
+       "type": "string",
+       "format": "int64"
+      }
+     },
+     "products_requiring_country": {
+      "type": "array",
+      "description": "Список идентификаторов товаров (SKU), для которых нужно передать информацию о стране-изготовителе.\n\nДля сборки отправления передайте информацию о стране-изготовителе для всех перечисленных товаров методом [/v2/posting/fbs/product/country/set](#operation/PostingAPI_SetCountryProductFbsPostingV2).\n",
+      "items": {
+       "type": "string",
+       "format": "int64"
+      }
+     },
+     "products_requiring_gtd": {
+      "type": "array",
+      "description": "Список идентификаторов товаров (SKU), для которых нужно передать номера грузовой таможенной декларации (ГТД).\n\nДо сборки отправления передайте для всех перечисленных товаров номер грузовой таможенной декларации или информацию о том, \nчто номера нет, методом [/v6/fbs/posting/product/exemplar/set](#operation/PostingAPI_FbsPostingProductExemplarSetV6).\n",
+      "items": {
+       "type": "string",
+       "format": "int64"
+      }
+     },
+     "products_requiring_imei": {
+      "type": "array",
+      "description": "Список идентификаторов товаров, для которых нужно передать IMEI.",
+      "items": {
+       "type": "string",
+       "format": "int64"
+      }
+     },
+     "products_requiring_jw_uin": {
+      "type": "array",
+      "description": "Список товаров, для которых нужно передать уникальный идентификационный номер (УИН) ювелирного изделия.\n\nДо сборки отправления передайте для всех перечисленных товаров УИН методом [/v6/fbs/posting/product/exemplar/set](#operation/PostingAPI_FbsPostingProductExemplarSetV6).\n",
+      "items": {
+       "type": "string",
+       "format": "int64"
+      }
+     },
+     "products_requiring_mandatory_mark": {
+      "type": "array",
+      "description": "Список идентификаторов товаров (SKU), для которых нужно передать маркировку «Честный знак».\n\nДо сборки отправления передайте для всех перечисленных товаров маркировку «Честный знак» методом [/v6/fbs/posting/product/exemplar/set](#operation/PostingAPI_FbsPostingProductExemplarSetV6).\n",
+      "items": {
+       "type": "string",
+       "format": "int64"
+      }
+     },
+     "products_requiring_rnpt": {
+      "type": "array",
+      "description": "Список идентификаторов товаров (SKU), для которых нужно передать регистрационный номер партии товара (РНПТ).\n\nДо сборки отправления передайте для всех перечисленных товаров РНПТ методом [/v6/fbs/posting/product/exemplar/set](#operation/PostingAPI_FbsPostingProductExemplarSetV6).\n",
+      "items": {
+       "type": "string",
+       "format": "int64"
+      }
+     },
+     "products_requiring_weight": {
+      "type": "array",
+      "description": "Список товаров, для которых нужно передать вес.",
+      "items": {
+       "type": "string",
+       "format": "int64"
+      }
+     }
+    }
+   },
+   "posting.v4.PostingFbsUnfulfilledListResponse.Postings.SortingCenter": {
+    "type": "object",
+    "title": "object",
+    "description": "Информация о сортировочном центре, в который нужно привезти отправление. Для `integration_type_flow = hybrid_3pl_tracking`.\nЕсли значение `null`, информацию получить не удалось.\n",
+    "properties": {
+     "code": {
+      "type": "string",
+      "description": "Код сортировочного центра."
+     },
+     "name": {
+      "type": "string",
+      "description": "Название сортировочного центра."
+     }
+    }
+   },
+   "posting.v4.PostingFbsUnfulfilledListResponse.Postings.Tariffication": {
+    "type": "object",
+    "description": "Информация по тарификации отгрузки.",
+    "properties": {
+     "current_tariff_charge": {
+      "$ref": "#/components/schemas/money.Money.Current_tariff_charge"
+     },
+     "current_tariff_min_charge": {
+      "$ref": "#/components/schemas/money.Money.Current_tariff_min_charge"
+     },
+     "current_tariff_rate": {
+      "type": "number",
+      "format": "double",
+      "description": "Процент тарификации."
+     },
+     "current_tariff_type": {
+      "type": "string",
+      "description": "Тип тарификации — скидка или надбавка."
+     },
+     "next_tariff_charge": {
+      "$ref": "#/components/schemas/money.Money.Next_tariff_charge"
+     },
+     "next_tariff_min_charge": {
+      "$ref": "#/components/schemas/money.Money.Next_tariff_min_charge"
+     },
+     "next_tariff_rate": {
+      "type": "number",
+      "format": "double",
+      "description": "Процент, по которому будет тарифицироваться отправление через время из параметра `next_tariff_starts_at`."
+     },
+     "next_tariff_starts_at": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": " YYYY-MM-DDThh:mm:ss.mcsZ",
+      "description": "Дата и время, когда начнёт применяться новый тариф."
+     },
+     "next_tariff_type": {
+      "type": "string",
+      "description": "Тип тарификации через время из параметра `next_tariff_starts_at` — скидка или надбавка."
+     }
+    }
+   },
+   "posting.v4.PostingFbsUnfulfilledListResponse.Postings.TarifficationStep": {
+    "type": "object",
+    "properties": {
+     "min_charge": {
+      "$ref": "#/components/schemas/money.Money.Current_tariff_min_charge"
+     },
+     "tariff_charge": {
+      "$ref": "#/components/schemas/money.Money.Current_tariff_charge"
+     },
+     "tariff_deadline_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Дата и время окончания этапа тарификации. После этой даты автоматически применяется следующий этап."
+     },
+     "tariff_rate": {
+      "type": "number",
+      "format": "double",
+      "description": "Процент скидки или надбавки."
+     },
+     "tariff_type": {
+      "description": "Тип тарификации.",
+      "type": "string"
+     }
+    }
+   },
+   "postingv3FbsPostingWithParamsExamplars": {
+    "properties": {
+     "analytics_data": {
+      "type": "boolean",
+      "description": "Добавить в ответ данные аналитики."
+     },
+     "barcodes": {
+      "type": "boolean",
+      "description": "Добавить в ответ штрихкоды отправления."
+     },
+     "financial_data": {
+      "type": "boolean",
+      "description": "Добавить в ответ финансовые данные."
+     },
+     "legal_info": {
+      "type": "boolean",
+      "description": "Добавить в ответ юридическую информацию."
+     },
+     "product_exemplars": {
+      "type": "boolean",
+      "description": "Добавить в ответ данные о продуктах и их экземплярах."
+     },
+     "related_postings": {
+      "type": "boolean",
+      "description": "Добавить в ответ номера связанных отправлений. Связанные отправления — те, на которое было разделено родительское отправление при сборке.\n"
+     },
+     "translit": {
+      "type": "boolean",
+      "description": "Выполнить транслитерацию возвращаемых значений."
+     }
+    },
+    "type": "object",
+    "title": "object",
+    "description": "Дополнительные поля, которые нужно добавить в ответ."
+   },
+   "postingv3GetFbsPostingRequest": {
+    "required": [
+     "posting_number"
+    ],
+    "properties": {
+     "posting_number": {
+      "type": "string",
+      "description": "Идентификатор отправления."
+     },
+     "with": {
+      "$ref": "#/components/schemas/postingv3FbsPostingWithParamsExamplars"
+     }
+    },
+    "type": "object",
+    "title": "object"
+   },
+   "protobufAny": {
+    "type": "object",
+    "title": "object",
+    "properties": {
+     "typeUrl": {
+      "type": "string",
+      "description": "Тип протокола передачи данных."
+     },
+     "value": {
+      "type": "string",
+      "format": "byte",
+      "description": "Значение ошибки."
+     }
+    }
+   },
+   "rpcStatus": {
+    "type": "object",
+    "title": "object",
+    "properties": {
+     "code": {
+      "type": "integer",
+      "format": "int32",
+      "description": "Код ошибки."
+     },
+     "details": {
+      "type": "array",
+      "items": {
+       "$ref": "#/components/schemas/protobufAny"
+      },
+      "description": "Дополнительная информация об ошибке."
+     },
+     "message": {
+      "type": "string",
+      "description": "Описание ошибки."
+     }
+    }
+   },
+   "v2FboSinglePostingLegalInfo": {
+    "type": "object",
+    "description": "Юридическая информация о покупателе.",
+    "properties": {
+     "company_name": {
+      "type": "string",
+      "description": "Название компании."
+     },
+     "inn": {
+      "type": "string",
+      "description": "ИНН."
+     },
+     "kpp": {
+      "type": "string",
+      "description": "КПП."
+     }
+    }
+   },
+   "v3AdditionalDataItem": {
+    "properties": {
+     "key": {
+      "type": "string"
+     },
+     "value": {
+      "type": "string"
+     }
+    },
+    "type": "object",
+    "title": "object"
+   },
+   "v3Address": {
+    "properties": {
+     "address_tail": {
+      "type": "string",
+      "description": "Адрес в текстовом формате."
+     },
+     "city": {
+      "type": "string",
+      "description": "Город доставки."
+     },
+     "comment": {
+      "type": "string",
+      "description": "Комментарий к заказу."
+     },
+     "country": {
+      "type": "string",
+      "description": "Страна доставки."
+     },
+     "district": {
+      "type": "string",
+      "description": "Район доставки."
+     },
+     "latitude": {
+      "format": "double",
+      "type": "number",
+      "description": "Широта."
+     },
+     "longitude": {
+      "format": "double",
+      "type": "number",
+      "description": "Долгота."
+     },
+     "provider_pvz_code": {
+      "type": "string",
+      "description": "Код пункта выдачи заказов 3PL провайдера."
+     },
+     "pvz_code": {
+      "format": "int64",
+      "type": "integer",
+      "description": "Код пункта выдачи заказов."
+     },
+     "region": {
+      "type": "string",
+      "description": "Регион доставки."
+     },
+     "zip_code": {
+      "type": "string",
+      "description": "Почтовый индекс получателя."
+     }
+    },
+    "type": "object",
+    "title": "object",
+    "description": "Информация об адресе доставки."
+   },
+   "v3Addressee": {
+    "properties": {
+     "name": {
+      "type": "string",
+      "description": "Имя покупателя."
+     },
+     "phone": {
+      "type": "string",
+      "pattern": " +7(XXX)XXX-XX-XX",
+      "description": "Подменный контактный телефон получателя. \n\n[Подробнее о подменных номерах в Базе знаний](https://seller-edu.ozon.ru/rfbs/orders-cancellations/replacement-number)\n"
+     },
+     "pin": {
+      "type": "string",
+      "description": "Добавочный номер телефона получателя, вводится в тональном режиме. Только для отправлений realFBS со службами доставки:\n  - `3pl_tracking` — доставка внешней службой, продавец регистрирует заказ.\n  - `non_integrated` — доставка силами продавца.\n"
+     }
+    },
+    "description": "Контактные данные получателя."
+   },
+   "v3Barcodes": {
+    "properties": {
+     "lower_barcode": {
+      "type": "string",
+      "description": "Нижний штрихкод на маркировке отправления."
+     },
+     "upper_barcode": {
+      "type": "string",
+      "description": "Верхний штрихкод на маркировке отправления."
+     }
+    },
+    "type": "object",
+    "title": "object",
+    "description": "Штрихкоды отправления."
+   },
+   "v3Cancellation": {
+    "properties": {
+     "affect_cancellation_rating": {
+      "type": "boolean",
+      "description": "Если отмена влияет на рейтинг продавца — `true`."
+     },
+     "cancel_reason": {
+      "type": "string",
+      "description": "Причина отмены."
+     },
+     "cancel_reason_id": {
+      "format": "int64",
+      "type": "integer",
+      "description": "Идентификатор причины отмены отправления."
+     },
+     "cancellation_initiator": {
+      "type": "string",
+      "description": "Инициатор отмены:\n- `Продавец`, \n- `Клиент` или `покупатель`,\n- `Ozon`,  \n- `Система`, \n- `Служба доставки`.\n"
+     },
+     "cancellation_type": {
+      "type": "string",
+      "description": "Тип отмены отправления:\n- `seller` — отменено продавцом;\n- `client` или `customer` — отменено покупателем;\n- `ozon` — отменено Ozon;\n- `system`— отменено системой;\n- `delivery` — отменено службой доставки.\n"
+     },
+     "cancelled_after_ship": {
+      "type": "boolean",
+      "description": "Если отмена произошла после сборки отправления — `true`."
+     }
+    },
+    "type": "object",
+    "title": "object",
+    "description": "Информация об отмене."
+   },
+   "v3Customer": {
+    "properties": {
+     "address": {
+      "$ref": "#/components/schemas/v3Address"
+     },
+     "customer_id": {
+      "format": "int64",
+      "type": "integer",
+      "description": "Идентификатор покупателя."
+     },
+     "name": {
+      "type": "string",
+      "description": "Имя покупателя."
+     },
+     "phone": {
+      "type": "string",
+      "description": "Подменный контактный телефон покупателя. \n\n[Подробнее о подменных номерах в Базе знаний](https://seller-edu.ozon.ru/rfbs/orders-cancellations/replacement-number)\n"
+     }
+    },
+    "type": "object",
+    "title": "object",
+    "description": "Данные о покупателе."
+   },
+   "v3DeliveryMethod": {
+    "properties": {
+     "id": {
+      "format": "int64",
+      "type": "integer",
+      "description": "Идентификатор способа доставки."
+     },
+     "name": {
+      "type": "string",
+      "description": "Название способа доставки."
+     },
+     "tpl_provider": {
+      "type": "string",
+      "description": "Служба доставки."
+     },
+     "tpl_provider_id": {
+      "format": "int64",
+      "type": "integer",
+      "description": "Идентификатор службы доставки."
+     },
+     "warehouse": {
+      "type": "string",
+      "description": "Название склада."
+     },
+     "warehouse_id": {
+      "format": "int64",
+      "type": "integer",
+      "description": "Идентификатор склада."
+     }
+    },
+    "type": "object",
+    "title": "object",
+    "description": "Метод доставки."
+   },
+   "v3Dimensions": {
+    "properties": {
+     "height": {
+      "type": "string",
+      "description": "Высота упаковки."
+     },
+     "length": {
+      "type": "string",
+      "description": "Длина товара."
+     },
+     "weight": {
+      "type": "string",
+      "description": "Вес товара в упаковке."
+     },
+     "width": {
+      "type": "string",
+      "description": "Ширина упаковки."
+     }
+    },
+    "type": "object",
+    "title": "object",
+    "description": "Размеры товара."
+   },
+   "v3FbsPostingAnalyticsData": {
+    "properties": {
+     "city": {
+      "type": "string",
+      "description": "Город доставки. Только для отправлений rFBS и продавцов из СНГ."
+     },
+     "delivery_date_begin": {
+      "format": "date-time",
+      "type": "string",
+      "description": "Дата и время начала доставки."
+     },
+     "delivery_date_end": {
+      "format": "date-time",
+      "type": "string",
+      "description": "Дата и время конца доставки."
+     },
+     "delivery_type": {
+      "type": "string",
+      "description": "Способ доставки."
+     },
+     "is_legal": {
+      "type": "boolean",
+      "description": "Признак, что получатель юридическое лицо:\n  - `true` — юридическое лицо,\n  - `false` — физическое лицо.\n"
+     },
+     "is_premium": {
+      "type": "boolean",
+      "description": "Наличие подписки Premium."
+     },
+     "payment_type_group_name": {
+      "type": "string",
+      "description": "Способ оплаты: \n- `картой онлайн`,\n- `карта Ozon Банка`,\n- `автосписание с карты Ozon Банка при выдаче`,\n- `сохранённой картой при получении`,\n- `Система Быстрых Платежей`, \n- `Ozon Рассрочка`, \n- `оплата на расчётный счёт`,\n- `SberPay`,\n- `предоплата на стороне внешнего продавца`.\n"
+     },
+     "region": {
+      "type": "string",
+      "description": "Регион доставки. Только для отправлений rFBS."
+     },
+     "tpl_provider": {
+      "type": "string",
+      "description": "Служба доставки."
+     },
+     "tpl_provider_id": {
+      "format": "int64",
+      "type": "integer",
+      "description": "Идентификатор службы доставки."
+     },
+     "warehouse": {
+      "type": "string",
+      "description": "Название склада отправки заказа."
+     },
+     "warehouse_id": {
+      "format": "int64",
+      "type": "integer",
+      "description": "Идентификатор склада."
+     },
+     "client_delivery_date_begin": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Дата и время начала доставки. Только для отправлений, оформленных через [Ozon Доставку](#tag/OzonLogistics)."
+     },
+     "client_delivery_date_end": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Ожидаемая дата, до которой заказ будет доставлен. Только для отправлений, оформленных через [Ozon Доставку](#tag/OzonLogistics)."
+     }
+    },
+    "type": "object",
+    "title": "object",
+    "description": "Данные аналитики."
+   },
+   "v3FbsPostingDetail": {
+    "properties": {
+     "additional_data": {
+      "items": {
+       "$ref": "#/components/schemas/v3AdditionalDataItem"
+      },
+      "type": "array"
+     },
+     "addressee": {
+      "$ref": "#/components/schemas/v3Addressee"
+     },
+     "analytics_data": {
+      "$ref": "#/components/schemas/v3FbsPostingAnalyticsData"
+     },
+     "available_actions": {
+      "items": {
+       "type": "string"
+      },
+      "description": "Доступные действия и информация об отправлении:\n- `arbitration` — открыть спор;\n- `awaiting_delivery` — перевести в статус «Ожидает отгрузки»;\n- `can_create_chat` — начать чат с покупателем;\n- `cancel` — отменить отправление;\n- `click_track_number` — просмотреть по трек-номеру историю изменения статусов в личном кабинете;\n- `customer_phone_available` — телефон покупателя;\n- `has_weight_products` — весовые товары в отправлении;\n- `hide_region_and_city` — скрыть регион и город покупателя в отчёте;\n- `invoice_get` —  получить информацию из счёта-фактуры;\n- `invoice_send` — создать счёт-фактуру;\n- `invoice_update` — отредактировать счёт-фактуру;\n- `label_download_big` — скачать большую этикетку;\n- `label_download_small` — скачать маленькую этикетку;\n- `label_download` — скачать этикетку;\n- `non_int_delivered` — перевести в статус «Условно доставлен»;\n- `non_int_delivering` — перевести в статус «Доставляется»;\n- `non_int_last_mile` — перевести в статус «Курьер в пути»;\n- `product_cancel` — отменить часть товаров в отправлении;\n- `set_cutoff` — необходимо указать дату отгрузки, воспользуйтесь методом [/v1/posting/cutoff/set](#operation/PostingAPI_SetPostingCutoff);\n- `set_timeslot` — изменить время доставки покупателю;\n- `set_track_number` — указать или изменить трек-номер;\n- `ship_async_in_process` — отправление собирается;\n- `ship_async_retry` — собрать отправление повторно после ошибки сборки;\n- `ship_async` — собрать отправление;\n- `ship_with_additional_info` — необходимо заполнить дополнительную информацию;\n- `ship` — собрать отправление;\n- `update_cis` — изменить дополнительную информацию.\n"
+     },
+     "barcodes": {
+      "$ref": "#/components/schemas/v3Barcodes"
+     },
+     "cancellation": {
+      "$ref": "#/components/schemas/v3Cancellation"
+     },
+     "courier": {
+      "$ref": "#/components/schemas/FbsPostingDetailCourier"
+     },
+     "customer": {
+      "$ref": "#/components/schemas/v3Customer"
+     },
+     "container": {
+      "$ref": "#/components/schemas/posting.v4.PostingFbsListResponse.Postings.Container"
+     },
+     "container_sort_type": {
+      "type": "string",
+      "description": "Тип сортировки грузоместа:\n  - `SORT` — сортируемый;\n  - `NON-SORT` — несортируемый.\n"
+     },
+     "delivering_date": {
+      "format": "date-time",
+      "type": "string",
+      "description": "Дата передачи отправления в доставку."
+     },
+     "delivery_method": {
+      "$ref": "#/components/schemas/v3DeliveryMethod"
+     },
+     "delivery_price": {
+      "type": "string",
+      "description": "Стоимость доставки."
+     },
+     "external_order": {
+      "$ref": "#/components/schemas/posting.v3.FbsPostingDetail.ExternalOrder"
+     },
+     "fact_delivery_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Дата фактической передачи отправления в доставку."
+     },
+     "financial_data": {
+      "$ref": "#/components/schemas/v3PostingFinancialData"
+     },
+     "in_process_at": {
+      "format": "date-time",
+      "type": "string",
+      "description": "Дата и время начала обработки отправления."
+     },
+     "integration_type_flow": {
+      "type": "string",
+      "description": "Процесс обработки отправления:\n- `ozon` — доставка силами Ozon;\n- `aggregator` — доставка внешней службой, Ozon регистрирует заказ;\n- `non_integrated` — доставка силами продавца;\n- `3pl_tracking` — доставка внешней службой, продавец регистрирует заказ;\n- `hybrid` — гибридная интеграция;\n- `hybrid_aggregator` — гибридная интеграция с доставкой внешней службой, Ozon регистрирует заказ;\n- `hybrid_non_integrated` — гибридная интеграция с доставкой силами продавца;\n- `hybrid_3pl_tracking` — гибридная интеграция с доставкой внешней службой, продавец регистрирует заказ;\n- `click_and_collect` — бронирование в магазине партнёра.\n"
+     },
+     "is_express": {
+      "type": "boolean",
+      "description": "Если использовалась быстрая доставка Ozon Express — `true`."
+     },
+     "is_multibox": {
+      "type": "boolean",
+      "description": "Признак, что в отправлении есть многокоробочный товар и нужно передать количество коробок для него:\n\n- `true` — до сборки передайте количество коробок через метод [/v3/posting/multiboxqty/set](#operation/PostingAPI_PostingMultiBoxQtySetV3).\n- `false` — отправление собрано с указанием количества коробок в параметре `multi_box_qty` или в отправлении нет многокоробочного товара.\n"
+     },
+     "legal_info": {
+      "$ref": "#/components/schemas/v2FboSinglePostingLegalInfo"
+     },
+     "multi_box_qty": {
+      "type": "integer",
+      "format": "int32",
+      "description": "Количество коробок, в которые упакован товар."
+     },
+     "optional": {
+      "$ref": "#/components/schemas/v3FbsPostingDetailOptional"
+     },
+     "order_id": {
+      "format": "int64",
+      "type": "integer",
+      "description": "Идентификатор заказа, к которому относится отправление."
+     },
+     "order_number": {
+      "type": "string",
+      "description": "Номер заказа, к которому относится отправление."
+     },
+     "parent_posting_number": {
+      "type": "string",
+      "description": "Номер родительского отправления, в результате разделения которого появилось текущее."
+     },
+     "pickup_code_verified_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Дата и время успешной валидации кода курьера. Чтобы проверить код курьера, воспользуйтесь методом [/v1/posting/fbs/pick-up-code/verify](#operation/PostingAPI_PostingFBSPickupCodeVerify)."
+     },
+     "posting_number": {
+      "type": "string",
+      "description": "Номер отправления."
+     },
+     "product_exemplars": {
+      "$ref": "#/components/schemas/v3FbsPostingProductExemplarsV3"
+     },
+     "products": {
+      "items": {
+       "$ref": "#/components/schemas/v3PostingProductDetail"
+      },
+      "type": "array",
+      "description": "Массив товаров в отправлении."
+     },
+     "provider_status": {
+      "type": "string",
+      "description": "Статус службы доставки."
+     },
+     "prr_option": {
+      "$ref": "#/components/schemas/FbsPostingDetailPrrOption"
+     },
+     "related_postings": {
+      "$ref": "#/components/schemas/v3FbsPostingDetailRelatedPostings"
+     },
+     "related_weight_postings": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Список номеров связанных весовых отправлений."
+     },
+     "require_blr_traceable_attrs": {
+      "description": "`true`, если нужно заполнить атрибуты прослеживаемости.\n",
+      "type": "boolean"
+     },
+     "requirements": {
+      "$ref": "#/components/schemas/v3FbsPostingRequirementsV3"
+     },
+     "scanit": {
+      "type": "string",
+      "description": "Штрихкод ScanIt товара."
+     },
+     "shipment_date": {
+      "format": "date-time",
+      "type": "string",
+      "description": "Дата и время, до которой необходимо собрать отправление. Показываем рекомендованное время отгрузки. По истечении этого времени начнёт применяться новый тариф, информацию о нём уточняйте в поле `tariffication`."
+     },
+     "shipment_date_without_delay": {
+      "format": "date-time",
+      "type": "string",
+      "description": "Дата и время отгрузки без просрочки."
+     },
+     "sorting_center": {
+      "$ref": "#/components/schemas/posting.v3.FbsPostingDetail.SortingCenter"
+     },
+     "status": {
+      "type": "string",
+      "description": "Статус отправления:\n- `acceptance_in_progress` — идёт приёмка,\n- `arbitration` — арбитраж,\n- `awaiting_approve` — ожидает подтверждения,\n- `awaiting_deliver` — ожидает отгрузки,\n- `awaiting_packaging` — ожидает упаковки,\n- `awaiting_registration` — ожидает регистрации,\n- `awaiting_verification` — создано,\n- `cancelled` — отменено,\n- `cancelled_from_split_pending` — отменён из-за разделения отправления,\n- `client_arbitration` — клиентский арбитраж доставки,\n- `delivered` — доставлено,\n- `delivering` — доставляется,\n- `driver_pickup` — у водителя,\n- `not_accepted` — не принят на сортировочном центре,\n"
+     },
+     "substatus": {
+      "type": "string",
+      "description": "Подстатус отправления:\n- `posting_acceptance_in_progress` — идёт приёмка,\n- `posting_in_arbitration` — арбитраж,\n- `posting_created` — создано,\n- `posting_in_carriage` — в перевозке,\n- `posting_not_in_carriage` — не добавлено в перевозку,\n- `posting_registered` — зарегистрировано,\n- `posting_transferring_to_delivery` (`status=awaiting_deliver`) — передаётся в доставку,\n- `posting_awaiting_passport_data` — ожидает паспортных данных, \n- `posting_created` — создано,\n- `posting_awaiting_registration` — ожидает регистрации,\n- `posting_registration_error` — ошибка регистрации,\n- `posting_transferring_to_delivery` (`status=awaiting_registration`) — передаётся курьеру,\n- `posting_split_pending` — создано,\n- `posting_canceled` — отменено,\n- `posting_in_client_arbitration` — клиентский арбитраж доставки,\n- `posting_delivered` — доставлено,\n- `posting_received` — получено,\n- `posting_conditionally_delivered` — условно доставлено,\n- `posting_in_courier_service` — курьер в пути,\n- `posting_in_pickup_point` — в пункте выдачи,\n- `posting_on_way_to_city` — в пути в ваш город,\n- `posting_on_way_to_pickup_point` — в пути в пункт выдачи,\n- `posting_returned_to_warehouse` — возвращено на склад,\n- `posting_transferred_to_courier_service` — передаётся в службу доставки,\n- `posting_driver_pick_up` — у водителя,\n- `posting_not_in_sort_center` — не принято на сортировочном центре,\n- `ship_failed` — сборка не удалась.\n"
+     },
+     "previous_substatus": {
+      "type": "string",
+      "description": "Предыдущий подстатус отправления. Возможные значения:\n- `posting_acceptance_in_progress` — идёт приёмка,\n- `posting_in_arbitration` — арбитраж,\n- `posting_created` — создано,\n- `posting_in_carriage` — в перевозке,\n- `posting_not_in_carriage` — не добавлено в перевозку,\n- `posting_registered` — зарегистрировано,\n- `posting_transferring_to_delivery` (`status=awaiting_deliver`) — передаётся в доставку,\n- `posting_awaiting_passport_data` — ожидает паспортных данных, \n- `posting_created` — создано,\n- `posting_awaiting_registration` — ожидает регистрации,\n- `posting_registration_error` — ошибка регистрации,\n- `posting_transferring_to_delivery` (`status=awaiting_registration`) — передаётся курьеру,\n- `posting_split_pending` — создано,\n- `posting_canceled` — отменено,\n- `posting_in_client_arbitration` — клиентский арбитраж доставки,\n- `posting_delivered` — доставлено,\n- `posting_received` — получено,\n- `posting_conditionally_delivered` — условно доставлено,\n- `posting_in_courier_service` — курьер в пути,\n- `posting_in_pickup_point` — в пункте выдачи,\n- `posting_on_way_to_city` — в пути в ваш город,\n- `posting_on_way_to_pickup_point` — в пути в пункт выдачи,\n- `posting_returned_to_warehouse` — возвращено на склад,\n- `posting_transferred_to_courier_service` — передаётся в службу доставки,\n- `posting_driver_pick_up` — у водителя,\n- `posting_not_in_sort_center` — не принято на сортировочном центре.\n"
+     },
+     "tpl_integration_type": {
+      "type": "string",
+      "description": "Тип интеграции со службой доставки:\n  - `ozon` — доставка через Ozon логистику.\n  - `aggregator` — доставка внешней службой, Ozon регистрирует заказ.\n  - `3pl_tracking` — доставка внешней службой, продавец регистрирует заказ.\n  - `non_integrated` — доставка силами продавца.\n"
+     },
+     "tracking_number": {
+      "type": "string",
+      "description": "Трек-номер отправления."
+     },
+     "tariffication": {
+      "$ref": "#/components/schemas/v3FbsTariffication"
+     },
+     "tariffication_steps": {
+      "type": "array",
+      "description": "Этапы тарификации.",
+      "items": {
+       "$ref": "#/components/schemas/posting.v4.PostingFbsListResponse.Postings.TarifficationStep"
+      }
+     }
+    },
+    "type": "object",
+    "title": "object",
+    "description": "Информация об отправлении."
+   },
+   "v3FbsPostingDetailOptional": {
+    "type": "object",
+    "title": "object",
+    "description": "Список товаров с дополнительными характеристиками.",
+    "properties": {
+     "products_with_possible_mandatory_mark": {
+      "type": "array",
+      "description": "Список товаров с возможной маркировкой.",
+      "items": {
+       "type": "string",
+       "format": "int64"
+      }
+     }
+    }
+   },
+   "v3FbsPostingDetailRelatedPostings": {
+    "type": "object",
+    "title": "object",
+    "description": "Связанные отправления.",
+    "properties": {
+     "related_posting_numbers": {
+      "items": {
+       "type": "string"
+      },
+      "description": "Список номеров связанных отправлений."
+     }
+    }
+   },
+   "v3FbsPostingExemplarProductV3": {
+    "type": "object",
+    "title": "object",
+    "description": "Список товаров и экземпляров.",
+    "properties": {
+     "exemplars": {
+      "type": "array",
+      "items": {
+       "$ref": "#/components/schemas/v3FbsPostingProductExemplarInfoV3"
+      },
+      "description": "Информация по экземплярам."
+     },
+     "sku": {
+      "type": "integer",
+      "format": "int64",
+      "description": "Идентификатор товара в системе Ozon — SKU."
+     }
+    }
+   },
+   "v3FbsPostingProductExemplarInfoV3": {
+    "type": "object",
+    "title": "object",
+    "properties": {
+     "exemplar_id": {
+      "type": "integer",
+      "format": "int64",
+      "description": "Идентификатор экземпляра."
+     },
+     "mandatory_mark": {
+      "type": "string",
+      "description": "Обязательная маркировка «Честный ЗНАК»."
+     },
+     "gtd": {
+      "type": "string",
+      "description": "Номер грузовой таможенной декларации (ГТД)."
+     },
+     "is_gtd_absent": {
+      "type": "boolean",
+      "description": "Признак того, что не указан номер таможенной декларации."
+     },
+     "rnpt": {
+      "type": "string",
+      "description": "Регистрационный номер партии товара (РНПТ)."
+     },
+     "is_rnpt_absent": {
+      "type": "boolean",
+      "description": "Признак того, что не указан регистрационный номер партии товара (РНПТ)."
+     },
+     "weight": {
+      "type": "number",
+      "format": "float",
+      "description": "Фактический вес экземпляра."
+     },
+     "imei": {
+      "type": "array",
+      "description": "Список IMEI мобильных устройств.",
+      "items": {
+       "type": "string"
+      }
+     }
+    }
+   },
+   "v3FbsPostingProductExemplarsV3": {
+    "type": "object",
+    "title": "object",
+    "properties": {
+     "products": {
+      "type": "array",
+      "description": "Информация по продуктам.",
+      "items": {
+       "$ref": "#/components/schemas/v3FbsPostingExemplarProductV3"
+      }
+     }
+    },
+    "description": "Информация по продуктам и их экземплярам.\n\nОтвет содержит поле `product_exemplars`, если в запросе передан признак `with.product_exemplars = true`.\n"
+   },
+   "v3FbsPostingRequirementsV3": {
+    "type": "object",
+    "title": "object",
+    "properties": {
+     "products_requiring_change_country": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "format": "int64"
+      },
+      "description": "Список идентификаторов товаров (SKU), для которых нужно изменить страну-изготовитель. Чтобы изменить страну-изготовитель, используйте методы [/v2/posting/fbs/product/country/list](#operation/PostingAPI_ListCountryProductFbsPostingV2) и [/v2/posting/fbs/product/country/set](#operation/PostingAPI_SetCountryProductFbsPostingV2)."
+     },
+     "products_requiring_gtd": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "format": "int64"
+      },
+      "description": "Список идентификаторов товаров (SKU), для которых нужно передать номера таможенной декларации (ГТД).\n\nДо сборки отправления передайте для всех перечисленных товаров номер таможенной декларации или информацию о том, \nчто номера нет, методом [/v6/fbs/posting/product/exemplar/set](#operation/PostingAPI_FbsPostingProductExemplarSetV6).\n"
+     },
+     "products_requiring_country": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "format": "int64"
+      },
+      "description": "Список идентификаторов товаров (SKU), для которых нужно передать информацию о стране-изготовителе.\n\nДля сборки отправления передайте информацию о стране-изготовителе для всех перечисленных товаров с помощью метода [/v2/posting/fbs/product/country/set](#operation/PostingAPI_SetCountryProductFbsPostingV2).\n"
+     },
+     "products_requiring_mandatory_mark": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "format": "int64"
+      },
+      "description": "Список идентификаторов товаров (SKU), для которых нужно передать маркировку «Честный ЗНАК».\n\nДо сборки отправления передайте для всех перечисленных товаров маркировку «Честный ЗНАК» методом [/v6/fbs/posting/product/exemplar/set](#operation/PostingAPI_FbsPostingProductExemplarSetV6).\n"
+     },
+     "products_requiring_jw_uin": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "format": "int64"
+      },
+      "description": "Список товаров, для которых нужно передать уникальный идентификационный номер (УИН) ювелирного изделия.\n\nДо сборки отправления передайте для всех перечисленных товаров уникальный идентификационный номер (УИН) методом [/v6/fbs/posting/product/exemplar/set](#operation/PostingAPI_FbsPostingProductExemplarSetV6).\n"
+     },
+     "products_requiring_rnpt": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "format": "int64"
+      },
+      "description": "Список идентификаторов товаров (SKU), для которых нужно передать регистрационный номер партии товара (РНПТ).\n\nДо сборки отправления передайте для всех перечисленных товаров регистрационный номер партии товара (РНПТ) методом [/v6/fbs/posting/product/exemplar/set](#operation/PostingAPI_FbsPostingProductExemplarSetV6).\n"
+     },
+     "products_requiring_weight": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "format": "int64"
+      },
+      "description": "Список товаров, для которых нужно передать вес."
+     },
+     "products_requiring_imei": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "format": "int64"
+      },
+      "description": "Список идентификаторов товаров, для которых нужно передать IMEI."
+     }
+    },
+    "description": "Cписок продуктов, для которых нужно передать страну-изготовителя, номер грузовой таможенной декларации (ГТД), регистрационный номер партии товара (РНПТ), маркировку «Честный ЗНАК», другие маркировки или вес, чтобы перевести отправление в следующий статус."
+   },
+   "v3FbsTariffication": {
+    "description": "Информация по тарификации отгрузки.",
+    "type": "object",
+    "title": "object",
+    "properties": {
+     "current_tariff_rate": {
+      "type": "number",
+      "format": "double",
+      "description": "Текущий процент тарификации."
+     },
+     "current_tariff_type": {
+      "type": "string",
+      "description": "Текущий тип тарификации — скидка или надбавка."
+     },
+     "current_tariff_charge": {
+      "type": "string",
+      "description": "Текущая сумма скидки или надбавки."
+     },
+     "current_tariff_charge_currency_code": {
+      "type": "string",
+      "description": "Валюта суммы."
+     },
+     "next_tariff_rate": {
+      "type": "number",
+      "format": "double",
+      "description": "Процент, по которому будет тарифицироваться отправление через указанное в параметре `next_tariff_starts_at` время."
+     },
+     "next_tariff_type": {
+      "type": "string",
+      "description": "Тип тарифа, по которому будет тарифицироваться отправление через указанное в параметре `next_tariff_starts_at` время — скидка или надбавка."
+     },
+     "next_tariff_charge": {
+      "type": "string",
+      "description": "Сумма скидки или надбавки на следующем шаге тарификации."
+     },
+     "next_tariff_starts_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Дата и время, когда начнёт применяться новый тариф.\n\nФормат: `YYYY-MM-DDThh:mm:ss.mcsZ`. \n\nПример: `2023-11-13T08:05:57.657Z`.\n"
+     },
+     "next_tariff_charge_currency_code": {
+      "type": "string",
+      "description": "Валюта нового тарифа."
+     }
+    }
+   },
+   "v3GetFbsPostingResponseV3": {
+    "properties": {
+     "result": {
+      "$ref": "#/components/schemas/v3FbsPostingDetail"
+     }
+    },
+    "type": "object",
+    "title": "object"
+   },
+   "v3PostingFinancialData": {
+    "properties": {
+     "cluster_from": {
+      "type": "string",
+      "description": "Код региона, откуда отправляется заказ."
+     },
+     "cluster_to": {
+      "type": "string",
+      "description": "Код региона, куда доставляется заказ."
+     },
+     "products": {
+      "items": {
+       "$ref": "#/components/schemas/PostingFinancialDataProduct"
+      },
+      "type": "array",
+      "description": "Список товаров в заказе."
+     }
+    },
+    "type": "object",
+    "title": "object",
+    "description": "Данные о стоимости товара, размере скидки, выплате и комиссии."
+   },
+   "v3PostingProductDetail": {
+    "properties": {
+     "dimensions": {
+      "$ref": "#/components/schemas/v3Dimensions"
+     },
+     "mandatory_mark": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "description": "Обязательная маркировка товара.",
+      "deprecated": true
+     },
+     "name": {
+      "type": "string",
+      "description": "Название."
+     },
+     "offer_id": {
+      "type": "string",
+      "description": "Идентификатор товара в системе продавца — артикул."
+     },
+     "price": {
+      "type": "string",
+      "description": "Цена товара с учётом скидок — это значение показывается на карточке товара."
+     },
+     "jw_uin": {
+      "type": "array of strings",
+      "description": "Уникальный идентификационный номер (УИН) ювелирного изделия."
+     },
+     "currency_code": {
+      "type": "string",
+      "description": "Валюта ваших цен. Совпадает с валютой, которая установлена в настройках личного кабинета.\n\nВозможные значения: \n  - `RUB` — российский рубль,\n  - `BYN` — белорусский рубль,\n  - `KZT` — тенге,\n  - `EUR` — евро,\n  - `USD` — доллар США,\n  - `CNY` — юань.\n"
+     },
+     "is_blr_traceable": {
+      "type": "boolean",
+      "description": "Признак прослеживаемости товара."
+     },
+     "is_marketplace_buyout": {
+      "type": "boolean",
+      "description": "`true`, если Ozon выкупил товар.\n\n[Подробнее о выкупе товаров в Базе знаний продавца](https://seller-edu.ozon.ru/commissions-tariffs/commissions-tariffs-ozon/prodaji-tovarov-v-eaes-i-drugie-strany#какие-товары-выкупает-ozon)\n"
+     },
+     "quantity": {
+      "format": "int32",
+      "type": "integer",
+      "description": "Количество товара."
+     },
+     "sku": {
+      "format": "int64",
+      "type": "integer",
+      "description": "Идентификатор товара на Ozon."
+     },
+     "is_weight_needed": {
+      "type": "boolean",
+      "description": "`true`, если товар весовой.\n"
+     },
+     "weight_max": {
+      "type": "number",
+      "format": "float",
+      "description": "Максимальный вес экземпляра."
+     },
+     "weight_min": {
+      "type": "number",
+      "format": "float",
+      "description": "Минимальный вес экземпляра."
+     },
+     "has_imei": {
+      "type": "boolean",
+      "description": "Признак наличия IMEI.\n\nЕсли IMEI есть — `true`.\n"
+     }
+    },
+    "type": "object",
+    "title": "object",
+    "description": "Размеры товара."
+   }
+  }
+ }
+}
