@@ -9,4 +9,4 @@
 - Статусы и типы импортируются из `packages/shared`, свои литералы не заводить (INV-12).
 - Операции ТСД принимают `operationId` и идемпотентны (INV-03).
 - Заказ сопоставляется с товаром по `offer_id` через `MarketplaceListing` (INV-14).
-- `schema.prisma` и миграции меняет только contract-owner.
+- `schema.prisma`, миграции и интерфейс адаптера `src/integrations/marketplace-adapter.port.ts` меняет только contract-owner.

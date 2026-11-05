@@ -1,0 +1,12 @@
+packages:
+  - 'packages/*'
+  - 'apps/*'
+
+# Единые версии общих инструментов для всех пакетов (pnpm catalog).
+# В package.json пакета указывается "catalog:" вместо версии — чтобы версии
+# не разъезжались между apps/* и packages/*.
+catalog:
+  '@types/node': ^24.19.2
+  typescript: ^7.0.2
+  vitest: ^5.1.0
+  zod: ^4.6.7

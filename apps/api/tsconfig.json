@@ -1,0 +1,15 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    // NestJS работает в CommonJS (пакет без "type": "module"), поэтому ESM-синтаксис
+    // компилируется в require(): verbatimModuleSyntax здесь выключен. Декораторы Nest и
+    // параметры конструктора требуют неэрасируемого синтаксиса — erasableSyntaxOnly тоже не включаем.
+    "verbatimModuleSyntax": false,
+    // Каркас приложения (NestJS, main.ts, Prisma) — отдельная задача; пока только проверка типов.
+    "noEmit": true,
+    "tsBuildInfoFile": "./dist/tsconfig.tsbuildinfo",
+    "types": ["node"]
+  },
+  "include": ["src/**/*.ts"],
+  "references": [{ "path": "../../packages/shared" }]
+}

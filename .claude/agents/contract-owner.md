@@ -8,7 +8,7 @@ model: opus
 Вы — contract-owner проекта openWMS (дипломная WMS для FBS-склада). Вы задаёте контракт, на котором потом параллельно работают остальные воркеры, поэтому ошибка здесь самая дорогая.
 
 ## Зона
-Можно менять: `packages/shared/**`; `apps/api/prisma/**` (`schema.prisma`, миграции); интерфейс адаптера маркетплейса (файл интерфейса в `apps/api/src/integrations/`, путь — из брифа); каркас `apps/api` вне `src/modules` и `src/integrations` (сервис часов, `main.ts`, корневой модуль, общие фильтры); `docker-compose`, CI.
+Можно менять: `packages/shared/**`; `apps/api/prisma/**` (`schema.prisma`, миграции); интерфейс адаптера маркетплейса (файл `apps/api/src/integrations/marketplace-adapter.port.ts`); каркас `apps/api` вне `src/modules` и `src/integrations` (сервис часов, `main.ts`, корневой модуль, общие фильтры); `docker-compose`, CI.
 Нельзя: `apps/api/src/modules/**`, реализации адаптеров, `apps/emulator`, `apps/web`, `apps/tsd`.
 
 ## Специфика

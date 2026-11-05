@@ -32,9 +32,9 @@
 | Агент | Может менять | Не может менять |
 |---|---|---|
 | оркестратор | `docs/tasks/**`, `CLAUDE.md`, `.claude/**`, `docs/agents/**`; коммиты и слияния | прикладной код |
-| `contract-owner` | `packages/shared/**`; `apps/api/prisma/**` (`schema.prisma`, миграции); интерфейс адаптера МП (файл интерфейса в `apps/api/src/integrations/`, путь — в брифе); каркас `apps/api` вне `src/modules` и `src/integrations` (сервис часов, `main.ts`, корневой модуль, общие фильтры); `docker-compose`, CI | `src/modules/**`, реализации адаптеров, клиенты |
+| `contract-owner` | `packages/shared/**`; `apps/api/prisma/**` (`schema.prisma`, миграции); интерфейс адаптера МП (файл `apps/api/src/integrations/marketplace-adapter.port.ts`); каркас `apps/api` вне `src/modules` и `src/integrations` (сервис часов, `main.ts`, корневой модуль, общие фильтры); `docker-compose`, CI | `src/modules/**`, реализации адаптеров, клиенты |
 | `api-worker` | `apps/api/src/modules/**` (в т. ч. планировщик волн — `modules/waves`) | `apps/api/src/integrations/**`, `packages/shared`, `schema.prisma` |
-| `adapter-worker` | `apps/api/src/integrations/**` (адаптеры, лимитеры, outbox), кроме файла интерфейса адаптера | `src/modules/**`, `packages/shared`, код без выжимки в `docs/api-refs/` |
+| `adapter-worker` | `apps/api/src/integrations/**` (адаптеры, лимитеры, outbox), кроме `marketplace-adapter.port.ts` | `src/modules/**`, `packages/shared`, код без выжимки в `docs/api-refs/` |
 | `emulator-worker` | `apps/emulator/**`, `packages/order-stream/**`, `packages/gs1/**`, `packages/simulator/**`, `fixtures/**` | `apps/api/**`; эндпоинт, который не вызывает адаптер |
 | `web-worker` | `apps/web/**` | всё остальное |
 | `tsd-worker` | `apps/tsd/**` | всё остальное |
