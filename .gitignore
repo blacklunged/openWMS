@@ -28,3 +28,7 @@ docs/api-refs/_specs/wb/*
 !docs/api-refs/_specs/ozon/.gitkeep
 !docs/api-refs/_specs/wb/.gitkeep
 scripts/specs/node_modules/
+
+# сырые страницы документации Ozon/WB (crawl-docs-browser.mjs), вне git до проверки условий использования
+docs/api-refs/_docs/*
+!docs/api-refs/_docs/.gitkeep
