@@ -1,0 +1,6 @@
+interface:
+  display_name: "Архитектурные решения openWMS"
+  short_description: "Архитектурные решения и объяснения для защиты"
+  default_prompt: "Используй $openwms-adr для работы по текущей задаче openWMS."
+policy:
+  allow_implicit_invocation: false

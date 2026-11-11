@@ -1,0 +1,6 @@
+interface:
+  display_name: "Разработка openWMS"
+  short_description: "Разработка задач через оркестратора и воркеров"
+  default_prompt: "Используй $openwms-feature для работы по текущей задаче openWMS."
+policy:
+  allow_implicit_invocation: false

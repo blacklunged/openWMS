@@ -1,0 +1,6 @@
+interface:
+  display_name: "Исследования openWMS"
+  short_description: "Исследования с источниками и вариантами решений"
+  default_prompt: "Используй $openwms-research для работы по текущей задаче openWMS."
+policy:
+  allow_implicit_invocation: false

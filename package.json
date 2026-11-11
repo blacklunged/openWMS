@@ -14,7 +14,8 @@
     "typecheck": "pnpm -r typecheck",
     "test": "pnpm -r test",
     "format": "prettier --write \"{apps,packages}/**/*.{ts,tsx,json}\" \"*.{json,yaml,yml}\"",
-    "format:check": "prettier --check \"{apps,packages}/**/*.{ts,tsx,json}\" \"*.{json,yaml,yml}\""
+    "format:check": "prettier --check \"{apps,packages}/**/*.{ts,tsx,json}\" \"*.{json,yaml,yml}\"",
+    "check:invariants": "bash scripts/check-invariants.sh --all"
   },
   "devDependencies": {
     "prettier": "^3.9.10"

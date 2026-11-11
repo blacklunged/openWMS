@@ -1,0 +1,6 @@
+interface:
+  display_name: "Ревью openWMS"
+  short_description: "Независимая проверка диффа и инвариантов"
+  default_prompt: "Используй $openwms-review для работы по текущей задаче openWMS."
+policy:
+  allow_implicit_invocation: false

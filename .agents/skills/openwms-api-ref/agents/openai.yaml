@@ -1,0 +1,6 @@
+interface:
+  display_name: "Выжимки API площадок"
+  short_description: "Выжимки API площадок по официальным источникам"
+  default_prompt: "Используй $openwms-api-ref для работы по текущей задаче openWMS."
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,4 @@
+# Проектные настройки; модели и разрешения наследуются от пользователя.
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 3
